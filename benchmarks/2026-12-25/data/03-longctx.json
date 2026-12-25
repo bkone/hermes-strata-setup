@@ -1,0 +1,1358 @@
+{
+ "started_iso": "2026-12-25T13:08:13-0500",
+ "retention_token": "[[RETAIN-77]]",
+ "records": [
+  {
+   "label": "ctx-4096-cold0",
+   "started_wall": 1798222093.7376413,
+   "started_iso": "2026-12-25T13:08:21-0500",
+   "total_s": 7.674,
+   "ttft_s": 6.304,
+   "first_chunk_s": 6.304,
+   "decode_wall_s": 1.37,
+   "prompt_tokens": 3732,
+   "completion_tokens": 47,
+   "cached_tokens": null,
+   "server_timings": null,
+   "finish_reason": "stop",
+   "text_head": "CATALOG=47-B-88213-DELTA, WEIGHT=12.4 tonnes\n\nSHIP=Nordic Dawn, WEIGHT=15.6 tonnes\n\n[[RETAIN-77]]",
+   "text_tail": "CATALOG=47-B-88213-DELTA, WEIGHT=12.4 tonnes\n\nSHIP=Nordic Dawn, WEIGHT=15.6 tonnes\n\n[[RETAIN-77]]",
+   "text_full": "CATALOG=47-B-88213-DELTA, WEIGHT=12.4 tonnes\n\nSHIP=Nordic Dawn, WEIGHT=15.6 tonnes\n\n[[RETAIN-77]]",
+   "text_len": 97,
+   "error": null,
+   "streamed": true,
+   "client_prefill_tok_s": 592.0,
+   "client_decode_tok_s": 34.3,
+   "client_e2e_tok_s": 492.4,
+   "engine": {
+    "expert_cache": {
+     "hit_rate_pct": 76.4,
+     "hits": 9072,
+     "lookups": 11872
+    },
+    "kv_stream": {
+     "vram_hit_pct": 96.9,
+     "block_reads": 292700,
+     "ram_read_mib": 36.6
+    },
+    "request": {
+     "prompt_tokens": 3732,
+     "reused_tokens": 0,
+     "read_tokens": 3732,
+     "prefill_ms": 6192,
+     "prefill_tok_s": 602.7,
+     "gen_tokens": 47,
+     "gen_ms": 1462,
+     "gen_tok_s": 32.1,
+     "drafts_accepted": 25,
+     "drafts_total": 31
+    },
+    "park": {
+     "tokens": 460,
+     "ms": 13.6
+    },
+    "suffix_drafts": {
+     "windows": 1,
+     "accepted": 6,
+     "total": 11
+    }
+   },
+   "meta": {
+    "level": 4096,
+    "iteration": 0,
+    "cache": "cold"
+   },
+   "memory_peaks": {
+    "strata_rss_mib": 29778,
+    "gpu_mem_mib": 7104,
+    "mem_available_mib": 24935,
+    "gpu_util": 100,
+    "cpu_pct": 51.1
+   },
+   "wall_seconds": 7.7,
+   "scores": {
+    "niah_catalog": true,
+    "niah_weight": true,
+    "multidoc_ship": true,
+    "multidoc_weight": true,
+    "retention": true
+   }
+  },
+  {
+   "label": "ctx-4096-warm1",
+   "started_wall": 1798222106.413791,
+   "started_iso": "2026-12-25T13:08:27-0500",
+   "total_s": 1.361,
+   "ttft_s": 0.212,
+   "first_chunk_s": 0.212,
+   "decode_wall_s": 1.15,
+   "prompt_tokens": 3732,
+   "completion_tokens": 47,
+   "cached_tokens": null,
+   "server_timings": null,
+   "finish_reason": "stop",
+   "text_head": "CATALOG=47-B-88213-DELTA, WEIGHT=12.4 tonnes\n\nSHIP=Nordic Dawn, WEIGHT=15.6 tonnes\n\n[[RETAIN-77]]",
+   "text_tail": "CATALOG=47-B-88213-DELTA, WEIGHT=12.4 tonnes\n\nSHIP=Nordic Dawn, WEIGHT=15.6 tonnes\n\n[[RETAIN-77]]",
+   "text_full": "CATALOG=47-B-88213-DELTA, WEIGHT=12.4 tonnes\n\nSHIP=Nordic Dawn, WEIGHT=15.6 tonnes\n\n[[RETAIN-77]]",
+   "text_len": 97,
+   "error": null,
+   "streamed": true,
+   "client_prefill_tok_s": 17603.8,
+   "client_decode_tok_s": 40.9,
+   "client_e2e_tok_s": 2776.3,
+   "engine": {
+    "expert_cache": {
+     "hit_rate_pct": 88.9,
+     "hits": 10770,
+     "lookups": 12115
+    },
+    "kv_stream": {
+     "vram_hit_pct": 98.36,
+     "block_reads": 554590,
+     "ram_read_mib": 36.6
+    },
+    "request": {
+     "prompt_tokens": 3732,
+     "reused_tokens": 3727,
+     "read_tokens": 5,
+     "prefill_ms": 98,
+     "prefill_tok_s": 50.9,
+     "gen_tokens": 47,
+     "gen_ms": 1247,
+     "gen_tok_s": 37.7,
+     "drafts_accepted": 23,
+     "drafts_total": 23
+    }
+   },
+   "meta": {
+    "level": 4096,
+    "iteration": 1,
+    "cache": "warm"
+   },
+   "memory_peaks": {
+    "strata_rss_mib": 29903,
+    "gpu_mem_mib": 7104,
+    "mem_available_mib": 24746,
+    "gpu_util": 20,
+    "cpu_pct": 34.7
+   },
+   "wall_seconds": 1.4,
+   "scores": {
+    "niah_catalog": true,
+    "niah_weight": true,
+    "multidoc_ship": true,
+    "multidoc_weight": true,
+    "retention": true
+   }
+  },
+  {
+   "label": "ctx-4096-warm2",
+   "started_wall": 1798222112.776056,
+   "started_iso": "2026-12-25T13:08:34-0500",
+   "total_s": 1.305,
+   "ttft_s": 0.203,
+   "first_chunk_s": 0.203,
+   "decode_wall_s": 1.102,
+   "prompt_tokens": 3732,
+   "completion_tokens": 47,
+   "cached_tokens": null,
+   "server_timings": null,
+   "finish_reason": "stop",
+   "text_head": "CATALOG=47-B-88213-DELTA, WEIGHT=12.4 tonnes\n\nSHIP=Nordic Dawn, WEIGHT=15.6 tonnes\n\n[[RETAIN-77]]",
+   "text_tail": "CATALOG=47-B-88213-DELTA, WEIGHT=12.4 tonnes\n\nSHIP=Nordic Dawn, WEIGHT=15.6 tonnes\n\n[[RETAIN-77]]",
+   "text_full": "CATALOG=47-B-88213-DELTA, WEIGHT=12.4 tonnes\n\nSHIP=Nordic Dawn, WEIGHT=15.6 tonnes\n\n[[RETAIN-77]]",
+   "text_len": 97,
+   "error": null,
+   "streamed": true,
+   "client_prefill_tok_s": 18384.2,
+   "client_decode_tok_s": 42.6,
+   "client_e2e_tok_s": 2895.6,
+   "engine": {
+    "expert_cache": {
+     "hit_rate_pct": 89.7,
+     "hits": 11054,
+     "lookups": 12330
+    },
+    "kv_stream": {
+     "vram_hit_pct": 98.89,
+     "block_reads": 816480,
+     "ram_read_mib": 36.6
+    },
+    "request": {
+     "prompt_tokens": 3732,
+     "reused_tokens": 3727,
+     "read_tokens": 5,
+     "prefill_ms": 103,
+     "prefill_tok_s": 48.7,
+     "gen_tokens": 47,
+     "gen_ms": 1186,
+     "gen_tok_s": 39.6,
+     "drafts_accepted": 23,
+     "drafts_total": 23
+    }
+   },
+   "meta": {
+    "level": 4096,
+    "iteration": 2,
+    "cache": "warm"
+   },
+   "memory_peaks": {
+    "strata_rss_mib": 29903,
+    "gpu_mem_mib": 7104,
+    "mem_available_mib": 24735,
+    "gpu_util": 0,
+    "cpu_pct": 24.8
+   },
+   "wall_seconds": 1.3,
+   "scores": {
+    "niah_catalog": true,
+    "niah_weight": true,
+    "multidoc_ship": true,
+    "multidoc_weight": true,
+    "retention": true
+   }
+  },
+  {
+   "label": "ctx-8192-cold0",
+   "started_wall": 1798222119.0823493,
+   "started_iso": "2026-12-25T13:08:52-0500",
+   "total_s": 13.713,
+   "ttft_s": 12.643,
+   "first_chunk_s": 12.541,
+   "decode_wall_s": 1.07,
+   "prompt_tokens": 7328,
+   "completion_tokens": 47,
+   "cached_tokens": null,
+   "server_timings": null,
+   "finish_reason": "stop",
+   "text_head": "CATALOG=47-B-88213-DELTA, WEIGHT=12.4 tonnes\n\nSHIP=Nordic Dawn, WEIGHT=15.6 tonnes\n\n[[RETAIN-77]]",
+   "text_tail": "CATALOG=47-B-88213-DELTA, WEIGHT=12.4 tonnes\n\nSHIP=Nordic Dawn, WEIGHT=15.6 tonnes\n\n[[RETAIN-77]]",
+   "text_full": "CATALOG=47-B-88213-DELTA, WEIGHT=12.4 tonnes\n\nSHIP=Nordic Dawn, WEIGHT=15.6 tonnes\n\n[[RETAIN-77]]",
+   "text_len": 97,
+   "error": null,
+   "streamed": true,
+   "client_prefill_tok_s": 579.6,
+   "client_decode_tok_s": 43.9,
+   "client_e2e_tok_s": 537.8,
+   "engine": {
+    "expert_cache": {
+     "hit_rate_pct": 89.4,
+     "hits": 10973,
+     "lookups": 12279
+    },
+    "kv_stream": {
+     "vram_hit_pct": 94.75,
+     "block_reads": 261890,
+     "ram_read_mib": 55.4
+    },
+    "request": {
+     "prompt_tokens": 7328,
+     "reused_tokens": 0,
+     "read_tokens": 7328,
+     "prefill_ms": 12495,
+     "prefill_tok_s": 586.5,
+     "gen_tokens": 47,
+     "gen_ms": 1198,
+     "gen_tok_s": 39.2,
+     "drafts_accepted": 23,
+     "drafts_total": 23
+    },
+    "park": {
+     "tokens": 3778,
+     "ms": 16.7
+    }
+   },
+   "meta": {
+    "level": 8192,
+    "iteration": 0,
+    "cache": "cold"
+   },
+   "memory_peaks": {
+    "strata_rss_mib": 29903,
+    "gpu_mem_mib": 7104,
+    "mem_available_mib": 24718,
+    "gpu_util": 100,
+    "cpu_pct": 37.0
+   },
+   "wall_seconds": 13.7,
+   "scores": {
+    "niah_catalog": true,
+    "niah_weight": true,
+    "multidoc_ship": true,
+    "multidoc_weight": true,
+    "retention": true
+   }
+  },
+  {
+   "label": "ctx-8192-warm1",
+   "started_wall": 1798222137.79597,
+   "started_iso": "2026-12-25T13:08:59-0500",
+   "total_s": 1.329,
+   "ttft_s": 0.21,
+   "first_chunk_s": 0.21,
+   "decode_wall_s": 1.119,
+   "prompt_tokens": 7328,
+   "completion_tokens": 47,
+   "cached_tokens": null,
+   "server_timings": null,
+   "finish_reason": "stop",
+   "text_head": "CATALOG=47-B-88213-DELTA, WEIGHT=12.4 tonnes\n\nSHIP=Nordic Dawn, WEIGHT=15.6 tonnes\n\n[[RETAIN-77]]",
+   "text_tail": "CATALOG=47-B-88213-DELTA, WEIGHT=12.4 tonnes\n\nSHIP=Nordic Dawn, WEIGHT=15.6 tonnes\n\n[[RETAIN-77]]",
+   "text_full": "CATALOG=47-B-88213-DELTA, WEIGHT=12.4 tonnes\n\nSHIP=Nordic Dawn, WEIGHT=15.6 tonnes\n\n[[RETAIN-77]]",
+   "text_len": 97,
+   "error": null,
+   "streamed": true,
+   "client_prefill_tok_s": 34895.2,
+   "client_decode_tok_s": 42.0,
+   "client_e2e_tok_s": 5547.5,
+   "engine": {
+    "expert_cache": {
+     "hit_rate_pct": 89.7,
+     "hits": 11093,
+     "lookups": 12369
+    },
+    "kv_stream": {
+     "vram_hit_pct": 97.38,
+     "block_reads": 523780,
+     "ram_read_mib": 55.4
+    },
+    "request": {
+     "prompt_tokens": 7328,
+     "reused_tokens": 7323,
+     "read_tokens": 5,
+     "prefill_ms": 107,
+     "prefill_tok_s": 46.6,
+     "gen_tokens": 47,
+     "gen_ms": 1199,
+     "gen_tok_s": 39.2,
+     "drafts_accepted": 23,
+     "drafts_total": 23
+    }
+   },
+   "meta": {
+    "level": 8192,
+    "iteration": 1,
+    "cache": "warm"
+   },
+   "memory_peaks": {
+    "strata_rss_mib": 29903,
+    "gpu_mem_mib": 7104,
+    "mem_available_mib": 24732,
+    "gpu_util": 98,
+    "cpu_pct": 50.5
+   },
+   "wall_seconds": 1.3,
+   "scores": {
+    "niah_catalog": true,
+    "niah_weight": true,
+    "multidoc_ship": true,
+    "multidoc_weight": true,
+    "retention": true
+   }
+  },
+  {
+   "label": "ctx-8192-warm2",
+   "started_wall": 1798222144.1260667,
+   "started_iso": "2026-12-25T13:09:05-0500",
+   "total_s": 1.328,
+   "ttft_s": 0.221,
+   "first_chunk_s": 0.221,
+   "decode_wall_s": 1.107,
+   "prompt_tokens": 7328,
+   "completion_tokens": 47,
+   "cached_tokens": null,
+   "server_timings": null,
+   "finish_reason": "stop",
+   "text_head": "CATALOG=47-B-88213-DELTA, WEIGHT=12.4 tonnes\n\nSHIP=Nordic Dawn, WEIGHT=15.6 tonnes\n\n[[RETAIN-77]]",
+   "text_tail": "CATALOG=47-B-88213-DELTA, WEIGHT=12.4 tonnes\n\nSHIP=Nordic Dawn, WEIGHT=15.6 tonnes\n\n[[RETAIN-77]]",
+   "text_full": "CATALOG=47-B-88213-DELTA, WEIGHT=12.4 tonnes\n\nSHIP=Nordic Dawn, WEIGHT=15.6 tonnes\n\n[[RETAIN-77]]",
+   "text_len": 97,
+   "error": null,
+   "streamed": true,
+   "client_prefill_tok_s": 33158.4,
+   "client_decode_tok_s": 42.5,
+   "client_e2e_tok_s": 5554.2,
+   "engine": {
+    "expert_cache": {
+     "hit_rate_pct": 89.8,
+     "hits": 11117,
+     "lookups": 12381
+    },
+    "kv_stream": {
+     "vram_hit_pct": 98.25,
+     "block_reads": 785670,
+     "ram_read_mib": 55.4
+    },
+    "request": {
+     "prompt_tokens": 7328,
+     "reused_tokens": 7323,
+     "read_tokens": 5,
+     "prefill_ms": 107,
+     "prefill_tok_s": 46.9,
+     "gen_tokens": 47,
+     "gen_ms": 1204,
+     "gen_tok_s": 39.0,
+     "drafts_accepted": 23,
+     "drafts_total": 23
+    }
+   },
+   "meta": {
+    "level": 8192,
+    "iteration": 2,
+    "cache": "warm"
+   },
+   "memory_peaks": {
+    "strata_rss_mib": 29903,
+    "gpu_mem_mib": 7104,
+    "mem_available_mib": 24764,
+    "gpu_util": 74,
+    "cpu_pct": 50.0
+   },
+   "wall_seconds": 1.3,
+   "scores": {
+    "niah_catalog": true,
+    "niah_weight": true,
+    "multidoc_ship": true,
+    "multidoc_weight": true,
+    "retention": true
+   }
+  },
+  {
+   "label": "ctx-16384-cold0",
+   "started_wall": 1798222150.4552517,
+   "started_iso": "2026-12-25T13:09:36-0500",
+   "total_s": 25.609,
+   "ttft_s": 24.472,
+   "first_chunk_s": 24.373,
+   "decode_wall_s": 1.136,
+   "prompt_tokens": 14297,
+   "completion_tokens": 47,
+   "cached_tokens": null,
+   "server_timings": null,
+   "finish_reason": "stop",
+   "text_head": "CATALOG=47-B-88213-DELTA, WEIGHT=12.4 tonnes\n\nSHIP=Nordic Dawn, WEIGHT=15.6 tonnes\n\n[[RETAIN-77]]",
+   "text_tail": "CATALOG=47-B-88213-DELTA, WEIGHT=12.4 tonnes\n\nSHIP=Nordic Dawn, WEIGHT=15.6 tonnes\n\n[[RETAIN-77]]",
+   "text_full": "CATALOG=47-B-88213-DELTA, WEIGHT=12.4 tonnes\n\nSHIP=Nordic Dawn, WEIGHT=15.6 tonnes\n\n[[RETAIN-77]]",
+   "text_len": 97,
+   "error": null,
+   "streamed": true,
+   "client_prefill_tok_s": 584.2,
+   "client_decode_tok_s": 41.4,
+   "client_e2e_tok_s": 560.1,
+   "engine": {
+    "expert_cache": {
+     "hit_rate_pct": 89.3,
+     "hits": 11382,
+     "lookups": 12744
+    },
+    "kv_stream": {
+     "vram_hit_pct": 92.93,
+     "block_reads": 272150,
+     "ram_read_mib": 77.5
+    },
+    "request": {
+     "prompt_tokens": 14297,
+     "reused_tokens": 0,
+     "read_tokens": 14297,
+     "prefill_ms": 24323,
+     "prefill_tok_s": 587.8,
+     "gen_tokens": 47,
+     "gen_ms": 1261,
+     "gen_tok_s": 37.3,
+     "drafts_accepted": 22,
+     "drafts_total": 24
+    },
+    "park": {
+     "tokens": 7374,
+     "ms": 21.3
+    }
+   },
+   "meta": {
+    "level": 16384,
+    "iteration": 0,
+    "cache": "cold"
+   },
+   "memory_peaks": {
+    "strata_rss_mib": 29903,
+    "gpu_mem_mib": 7104,
+    "mem_available_mib": 24750,
+    "gpu_util": 100,
+    "cpu_pct": 50.6
+   },
+   "wall_seconds": 25.6,
+   "scores": {
+    "niah_catalog": true,
+    "niah_weight": true,
+    "multidoc_ship": true,
+    "multidoc_weight": true,
+    "retention": true
+   }
+  },
+  {
+   "label": "ctx-16384-warm1",
+   "started_wall": 1798222181.06523,
+   "started_iso": "2026-12-25T13:09:42-0500",
+   "total_s": 1.399,
+   "ttft_s": 0.232,
+   "first_chunk_s": 0.232,
+   "decode_wall_s": 1.167,
+   "prompt_tokens": 14297,
+   "completion_tokens": 47,
+   "cached_tokens": null,
+   "server_timings": null,
+   "finish_reason": "stop",
+   "text_head": "CATALOG=47-B-88213-DELTA, WEIGHT=12.4 tonnes\n\nSHIP=Nordic Dawn, WEIGHT=15.6 tonnes\n\n[[RETAIN-77]]",
+   "text_tail": "CATALOG=47-B-88213-DELTA, WEIGHT=12.4 tonnes\n\nSHIP=Nordic Dawn, WEIGHT=15.6 tonnes\n\n[[RETAIN-77]]",
+   "text_full": "CATALOG=47-B-88213-DELTA, WEIGHT=12.4 tonnes\n\nSHIP=Nordic Dawn, WEIGHT=15.6 tonnes\n\n[[RETAIN-77]]",
+   "text_len": 97,
+   "error": null,
+   "streamed": true,
+   "client_prefill_tok_s": 61625.0,
+   "client_decode_tok_s": 40.3,
+   "client_e2e_tok_s": 10253.8,
+   "engine": {
+    "expert_cache": {
+     "hit_rate_pct": 89.4,
+     "hits": 11451,
+     "lookups": 12805
+    },
+    "kv_stream": {
+     "vram_hit_pct": 96.47,
+     "block_reads": 544300,
+     "ram_read_mib": 77.5
+    },
+    "request": {
+     "prompt_tokens": 14297,
+     "reused_tokens": 14292,
+     "read_tokens": 5,
+     "prefill_ms": 105,
+     "prefill_tok_s": 47.7,
+     "gen_tokens": 47,
+     "gen_ms": 1267,
+     "gen_tok_s": 37.1,
+     "drafts_accepted": 22,
+     "drafts_total": 24
+    }
+   },
+   "meta": {
+    "level": 16384,
+    "iteration": 1,
+    "cache": "warm"
+   },
+   "memory_peaks": {
+    "strata_rss_mib": 29778,
+    "gpu_mem_mib": 7104,
+    "mem_available_mib": 24914,
+    "gpu_util": 10,
+    "cpu_pct": 50.9
+   },
+   "wall_seconds": 1.4,
+   "scores": {
+    "niah_catalog": true,
+    "niah_weight": true,
+    "multidoc_ship": true,
+    "multidoc_weight": true,
+    "retention": true
+   }
+  },
+  {
+   "label": "ctx-16384-warm2",
+   "started_wall": 1798222187.4652216,
+   "started_iso": "2026-12-25T13:09:48-0500",
+   "total_s": 1.387,
+   "ttft_s": 0.222,
+   "first_chunk_s": 0.222,
+   "decode_wall_s": 1.166,
+   "prompt_tokens": 14297,
+   "completion_tokens": 47,
+   "cached_tokens": null,
+   "server_timings": null,
+   "finish_reason": "stop",
+   "text_head": "CATALOG=47-B-88213-DELTA, WEIGHT=12.4 tonnes\n\nSHIP=Nordic Dawn, WEIGHT=15.6 tonnes\n\n[[RETAIN-77]]",
+   "text_tail": "CATALOG=47-B-88213-DELTA, WEIGHT=12.4 tonnes\n\nSHIP=Nordic Dawn, WEIGHT=15.6 tonnes\n\n[[RETAIN-77]]",
+   "text_full": "CATALOG=47-B-88213-DELTA, WEIGHT=12.4 tonnes\n\nSHIP=Nordic Dawn, WEIGHT=15.6 tonnes\n\n[[RETAIN-77]]",
+   "text_len": 97,
+   "error": null,
+   "streamed": true,
+   "client_prefill_tok_s": 64400.9,
+   "client_decode_tok_s": 40.3,
+   "client_e2e_tok_s": 10339.6,
+   "engine": {
+    "expert_cache": {
+     "hit_rate_pct": 89.7,
+     "hits": 11573,
+     "lookups": 12903
+    },
+    "kv_stream": {
+     "vram_hit_pct": 97.64,
+     "block_reads": 816450,
+     "ram_read_mib": 77.5
+    },
+    "request": {
+     "prompt_tokens": 14297,
+     "reused_tokens": 14292,
+     "read_tokens": 5,
+     "prefill_ms": 106,
+     "prefill_tok_s": 47.4,
+     "gen_tokens": 47,
+     "gen_ms": 1263,
+     "gen_tok_s": 37.2,
+     "drafts_accepted": 22,
+     "drafts_total": 24
+    }
+   },
+   "meta": {
+    "level": 16384,
+    "iteration": 2,
+    "cache": "warm"
+   },
+   "memory_peaks": {
+    "strata_rss_mib": 29778,
+    "gpu_mem_mib": 7104,
+    "mem_available_mib": 24940,
+    "gpu_util": 74,
+    "cpu_pct": 41.9
+   },
+   "wall_seconds": 1.4,
+   "scores": {
+    "niah_catalog": true,
+    "niah_weight": true,
+    "multidoc_ship": true,
+    "multidoc_weight": true,
+    "retention": true
+   }
+  },
+  {
+   "label": "ctx-32768-cold0",
+   "started_wall": 1798222193.8536572,
+   "started_iso": "2026-12-25T13:10:44-0500",
+   "total_s": 50.218,
+   "ttft_s": 49.031,
+   "first_chunk_s": 48.986,
+   "decode_wall_s": 1.187,
+   "prompt_tokens": 28482,
+   "completion_tokens": 47,
+   "cached_tokens": null,
+   "server_timings": null,
+   "finish_reason": "stop",
+   "text_head": "CATALOG=47-B-88213-DELTA, WEIGHT=12.4 tonnes\n\nSHIP=Nordic Dawn, WEIGHT=15.6 tonnes\n\n[[RETAIN-77]]",
+   "text_tail": "CATALOG=47-B-88213-DELTA, WEIGHT=12.4 tonnes\n\nSHIP=Nordic Dawn, WEIGHT=15.6 tonnes\n\n[[RETAIN-77]]",
+   "text_full": "CATALOG=47-B-88213-DELTA, WEIGHT=12.4 tonnes\n\nSHIP=Nordic Dawn, WEIGHT=15.6 tonnes\n\n[[RETAIN-77]]",
+   "text_len": 97,
+   "error": null,
+   "streamed": true,
+   "client_prefill_tok_s": 580.9,
+   "client_decode_tok_s": 39.6,
+   "client_e2e_tok_s": 568.1,
+   "engine": {
+    "expert_cache": {
+     "hit_rate_pct": 89.5,
+     "hits": 11492,
+     "lookups": 12844
+    },
+    "kv_stream": {
+     "vram_hit_pct": 90.71,
+     "block_reads": 272150,
+     "ram_read_mib": 101.9
+    },
+    "request": {
+     "prompt_tokens": 28482,
+     "reused_tokens": 0,
+     "read_tokens": 28482,
+     "prefill_ms": 48927,
+     "prefill_tok_s": 582.1,
+     "gen_tokens": 47,
+     "gen_ms": 1258,
+     "gen_tok_s": 37.4,
+     "drafts_accepted": 22,
+     "drafts_total": 24
+    },
+    "park": {
+     "tokens": 14343,
+     "ms": 27.0
+    }
+   },
+   "meta": {
+    "level": 32768,
+    "iteration": 0,
+    "cache": "cold"
+   },
+   "memory_peaks": {
+    "strata_rss_mib": 29778,
+    "gpu_mem_mib": 7106,
+    "mem_available_mib": 24911,
+    "gpu_util": 100,
+    "cpu_pct": 51.0
+   },
+   "wall_seconds": 50.2,
+   "scores": {
+    "niah_catalog": true,
+    "niah_weight": true,
+    "multidoc_ship": true,
+    "multidoc_weight": true,
+    "retention": true
+   }
+  },
+  {
+   "label": "ctx-32768-warm1",
+   "started_wall": 1798222249.0730689,
+   "started_iso": "2026-12-25T13:10:50-0500",
+   "total_s": 1.371,
+   "ttft_s": 0.212,
+   "first_chunk_s": 0.212,
+   "decode_wall_s": 1.159,
+   "prompt_tokens": 28482,
+   "completion_tokens": 47,
+   "cached_tokens": null,
+   "server_timings": null,
+   "finish_reason": "stop",
+   "text_head": "CATALOG=47-B-88213-DELTA, WEIGHT=12.4 tonnes\n\nSHIP=Nordic Dawn, WEIGHT=15.6 tonnes\n\n[[RETAIN-77]]",
+   "text_tail": "CATALOG=47-B-88213-DELTA, WEIGHT=12.4 tonnes\n\nSHIP=Nordic Dawn, WEIGHT=15.6 tonnes\n\n[[RETAIN-77]]",
+   "text_full": "CATALOG=47-B-88213-DELTA, WEIGHT=12.4 tonnes\n\nSHIP=Nordic Dawn, WEIGHT=15.6 tonnes\n\n[[RETAIN-77]]",
+   "text_len": 97,
+   "error": null,
+   "streamed": true,
+   "client_prefill_tok_s": 134349.1,
+   "client_decode_tok_s": 40.6,
+   "client_e2e_tok_s": 20804.0,
+   "engine": {
+    "expert_cache": {
+     "hit_rate_pct": 89.9,
+     "hits": 11651,
+     "lookups": 12965
+    },
+    "kv_stream": {
+     "vram_hit_pct": 95.35,
+     "block_reads": 544300,
+     "ram_read_mib": 101.9
+    },
+    "request": {
+     "prompt_tokens": 28482,
+     "reused_tokens": 28477,
+     "read_tokens": 5,
+     "prefill_ms": 105,
+     "prefill_tok_s": 47.8,
+     "gen_tokens": 47,
+     "gen_ms": 1244,
+     "gen_tok_s": 37.8,
+     "drafts_accepted": 22,
+     "drafts_total": 24
+    }
+   },
+   "meta": {
+    "level": 32768,
+    "iteration": 1,
+    "cache": "warm"
+   },
+   "memory_peaks": {
+    "strata_rss_mib": 29652,
+    "gpu_mem_mib": 7106,
+    "mem_available_mib": 24962,
+    "gpu_util": 67,
+    "cpu_pct": 44.5
+   },
+   "wall_seconds": 1.4,
+   "scores": {
+    "niah_catalog": true,
+    "niah_weight": true,
+    "multidoc_ship": true,
+    "multidoc_weight": true,
+    "retention": true
+   }
+  },
+  {
+   "label": "ctx-65536-cold0",
+   "started_wall": 1798222255.4464574,
+   "started_iso": "2026-12-25T13:12:39-0500",
+   "total_s": 103.657,
+   "ttft_s": 98.759,
+   "first_chunk_s": 98.759,
+   "decode_wall_s": 4.898,
+   "prompt_tokens": 56807,
+   "completion_tokens": 170,
+   "cached_tokens": null,
+   "server_timings": null,
+   "finish_reason": "stop",
+   "text_head": "**QUESTION 1 (retrieval):**\n\nCATALOG=47-B-88213-DELTA, WEIGHT=12.4 tonnes\n\n**QUESTION 2 (reasoning):**\n\nComparing the cargo weights listed in the four documents:\n- DOCUMENT 1 \u2014 Baltic Trader (Rotterdam): 9.7 tonnes\n- DOCUMENT 2 \u2014 Nordic Dawn (Gothenburg): 15.6 tonnes\n- DOCUMENT 3 \u2014 Iberian Star (Valencia): 8.9 tonnes\n- DOCUMENT 4 \u2014 Aegean Runner (Piraeus): 12.2 tonnes\n\nThe heaviest is the Nordic D",
+   "text_tail": "CUMENT 3 \u2014 Iberian Star (Valencia): 8.9 tonnes\n- DOCUMENT 4 \u2014 Aegean Runner (Piraeus): 12.2 tonnes\n\nThe heaviest is the Nordic Dawn at 15.6 tonnes.\n\nSHIP=Nordic Dawn, WEIGHT=15.6 tonnes\n\n[[RETAIN-77]]",
+   "text_full": "**QUESTION 1 (retrieval):**\n\nCATALOG=47-B-88213-DELTA, WEIGHT=12.4 tonnes\n\n**QUESTION 2 (reasoning):**\n\nComparing the cargo weights listed in the four documents:\n- DOCUMENT 1 \u2014 Baltic Trader (Rotterdam): 9.7 tonnes\n- DOCUMENT 2 \u2014 Nordic Dawn (Gothenburg): 15.6 tonnes\n- DOCUMENT 3 \u2014 Iberian Star (Valencia): 8.9 tonnes\n- DOCUMENT 4 \u2014 Aegean Runner (Piraeus): 12.2 tonnes\n\nThe heaviest is the Nordic Dawn at 15.6 tonnes.\n\nSHIP=Nordic Dawn, WEIGHT=15.6 tonnes\n\n[[RETAIN-77]]",
+   "text_len": 472,
+   "error": null,
+   "streamed": true,
+   "client_prefill_tok_s": 575.2,
+   "client_decode_tok_s": 34.7,
+   "client_e2e_tok_s": 549.7,
+   "engine": {
+    "expert_cache": {
+     "hit_rate_pct": 84.6,
+     "hits": 34462,
+     "lookups": 40721
+    },
+    "kv_stream": {
+     "vram_hit_pct": 94.63,
+     "block_reads": 908870,
+     "ram_read_mib": 196.8
+    },
+    "request": {
+     "prompt_tokens": 56807,
+     "reused_tokens": 0,
+     "read_tokens": 56807,
+     "prefill_ms": 98623,
+     "prefill_tok_s": 576.0,
+     "gen_tokens": 170,
+     "gen_ms": 4982,
+     "gen_tok_s": 34.1,
+     "drafts_accepted": 83,
+     "drafts_total": 86
+    },
+    "park": {
+     "tokens": 28528,
+     "ms": 40.9
+    }
+   },
+   "meta": {
+    "level": 65536,
+    "iteration": 0,
+    "cache": "cold"
+   },
+   "memory_peaks": {
+    "strata_rss_mib": 29652,
+    "gpu_mem_mib": 7110,
+    "mem_available_mib": 24957,
+    "gpu_util": 100,
+    "cpu_pct": 52.2
+   },
+   "wall_seconds": 103.7,
+   "scores": {
+    "niah_catalog": true,
+    "niah_weight": true,
+    "multidoc_ship": true,
+    "multidoc_weight": true,
+    "retention": true
+   }
+  },
+  {
+   "label": "ctx-131072-cold0",
+   "started_wall": 1798222364.1065307,
+   "started_iso": "2026-12-25T13:16:09-0500",
+   "total_s": 205.288,
+   "ttft_s": 200.784,
+   "first_chunk_s": 200.784,
+   "decode_wall_s": 4.504,
+   "prompt_tokens": 113255,
+   "completion_tokens": 158,
+   "cached_tokens": null,
+   "server_timings": null,
+   "finish_reason": "stop",
+   "text_head": "**QUESTION 1:**\n\nCATALOG=47-B-88213-DELTA, WEIGHT=12.4 tonnes\n\n**QUESTION 2:**\n\nComparing the four documents:\n- DOCUMENT 1 \u2014 Baltic Trader (Rotterdam): 9.7 tonnes\n- DOCUMENT 2 \u2014 Nordic Dawn (Gothenburg): 15.6 tonnes\n- DOCUMENT 3 \u2014 Iberian Star (Valencia): 8.9 tonnes\n- DOCUMENT 4 \u2014 Aegean Runner (Piraeus): 12.2 tonnes\n\nThe heaviest is the Nordic Dawn at 15.6 tonnes.\n\nSHIP=Nordic Dawn, WEIGHT=15.6 t",
+   "text_tail": "CUMENT 3 \u2014 Iberian Star (Valencia): 8.9 tonnes\n- DOCUMENT 4 \u2014 Aegean Runner (Piraeus): 12.2 tonnes\n\nThe heaviest is the Nordic Dawn at 15.6 tonnes.\n\nSHIP=Nordic Dawn, WEIGHT=15.6 tonnes\n\n[[RETAIN-77]]",
+   "text_full": "**QUESTION 1:**\n\nCATALOG=47-B-88213-DELTA, WEIGHT=12.4 tonnes\n\n**QUESTION 2:**\n\nComparing the four documents:\n- DOCUMENT 1 \u2014 Baltic Trader (Rotterdam): 9.7 tonnes\n- DOCUMENT 2 \u2014 Nordic Dawn (Gothenburg): 15.6 tonnes\n- DOCUMENT 3 \u2014 Iberian Star (Valencia): 8.9 tonnes\n- DOCUMENT 4 \u2014 Aegean Runner (Piraeus): 12.2 tonnes\n\nThe heaviest is the Nordic Dawn at 15.6 tonnes.\n\nSHIP=Nordic Dawn, WEIGHT=15.6 tonnes\n\n[[RETAIN-77]]",
+   "text_len": 420,
+   "error": null,
+   "streamed": true,
+   "client_prefill_tok_s": 564.1,
+   "client_decode_tok_s": 35.1,
+   "client_e2e_tok_s": 552.5,
+   "engine": {
+    "expert_cache": {
+     "hit_rate_pct": 84.8,
+     "hits": 33955,
+     "lookups": 40033
+    },
+    "kv_stream": {
+     "vram_hit_pct": 92.15,
+     "block_reads": 878070,
+     "ram_read_mib": 277.7
+    },
+    "request": {
+     "prompt_tokens": 113255,
+     "reused_tokens": 0,
+     "read_tokens": 113255,
+     "prefill_ms": 200538,
+     "prefill_tok_s": 564.8,
+     "gen_tokens": 158,
+     "gen_ms": 4662,
+     "gen_tok_s": 33.9,
+     "drafts_accepted": 79,
+     "drafts_total": 88
+    },
+    "park": {
+     "tokens": 56976,
+     "ms": 72.3
+    },
+    "suffix_drafts": {
+     "windows": 1,
+     "accepted": 6,
+     "total": 11
+    }
+   },
+   "meta": {
+    "level": 131072,
+    "iteration": 0,
+    "cache": "cold"
+   },
+   "memory_peaks": {
+    "strata_rss_mib": 29778,
+    "gpu_mem_mib": 7110,
+    "mem_available_mib": 24834,
+    "gpu_util": 100,
+    "cpu_pct": 50.6
+   },
+   "wall_seconds": 205.3,
+   "scores": {
+    "niah_catalog": true,
+    "niah_weight": true,
+    "multidoc_ship": true,
+    "multidoc_weight": true,
+    "retention": true
+   }
+  },
+  {
+   "label": "ctx-262144-cold0",
+   "started_wall": 1798222574.400475,
+   "started_iso": "2026-12-25T13:23:11-0500",
+   "total_s": 417.298,
+   "ttft_s": 416.02,
+   "first_chunk_s": 416.02,
+   "decode_wall_s": 1.278,
+   "prompt_tokens": 226192,
+   "completion_tokens": 47,
+   "cached_tokens": null,
+   "server_timings": null,
+   "finish_reason": "stop",
+   "text_head": "CATALOG=47-B-88213-DELTA, WEIGHT=12.4 tonnes\n\nSHIP=Nordic Dawn, WEIGHT=15.6 tonnes\n\n[[RETAIN-77]]",
+   "text_tail": "CATALOG=47-B-88213-DELTA, WEIGHT=12.4 tonnes\n\nSHIP=Nordic Dawn, WEIGHT=15.6 tonnes\n\n[[RETAIN-77]]",
+   "text_full": "CATALOG=47-B-88213-DELTA, WEIGHT=12.4 tonnes\n\nSHIP=Nordic Dawn, WEIGHT=15.6 tonnes\n\n[[RETAIN-77]]",
+   "text_len": 97,
+   "error": null,
+   "streamed": true,
+   "client_prefill_tok_s": 543.7,
+   "client_decode_tok_s": 36.8,
+   "client_e2e_tok_s": 542.2,
+   "engine": {
+    "expert_cache": {
+     "hit_rate_pct": 87.4,
+     "hits": 10629,
+     "lookups": 12165
+    },
+    "kv_stream": {
+     "vram_hit_pct": 83.91,
+     "block_reads": 272160,
+     "ram_read_mib": 176.4
+    },
+    "request": {
+     "prompt_tokens": 226192,
+     "reused_tokens": 0,
+     "read_tokens": 226192,
+     "prefill_ms": 415767,
+     "prefill_tok_s": 544.0,
+     "gen_tokens": 47,
+     "gen_ms": 1366,
+     "gen_tok_s": 34.4,
+     "drafts_accepted": 22,
+     "drafts_total": 24
+    },
+    "park": {
+     "tokens": 113412,
+     "ms": 124.2
+    }
+   },
+   "meta": {
+    "level": 262144,
+    "iteration": 0,
+    "cache": "cold"
+   },
+   "memory_peaks": {
+    "strata_rss_mib": 29841,
+    "gpu_mem_mib": 7110,
+    "mem_available_mib": 24714,
+    "gpu_util": 100,
+    "cpu_pct": 46.2
+   },
+   "wall_seconds": 417.3,
+   "scores": {
+    "niah_catalog": true,
+    "niah_weight": true,
+    "multidoc_ship": true,
+    "multidoc_weight": true,
+    "retention": true
+   }
+  }
+ ],
+ "by_level": {
+  "4096": {
+   "n_runs": 3,
+   "prompt_tokens": [
+    3732,
+    3732,
+    3732
+   ],
+   "prefill_tok_s_cold": {
+    "n": 1,
+    "mean": 592.0,
+    "min": 592.0,
+    "max": 592.0,
+    "median": 592.0,
+    "stdev": 0.0
+   },
+   "prefill_tok_s_warm": {
+    "n": 2,
+    "mean": 17994.0,
+    "min": 17603.8,
+    "max": 18384.2,
+    "median": 17994.0,
+    "stdev": 551.826
+   },
+   "decode_tok_s": {
+    "n": 3,
+    "mean": 39.267,
+    "min": 34.3,
+    "max": 42.6,
+    "median": 40.9,
+    "stdev": 4.384
+   },
+   "ttft_s": {
+    "n": 3,
+    "mean": 2.24,
+    "min": 0.203,
+    "max": 6.304,
+    "median": 0.212,
+    "stdev": 3.52
+   },
+   "wall_s": {
+    "n": 3,
+    "mean": 3.467,
+    "min": 1.3,
+    "max": 7.7,
+    "median": 1.4,
+    "stdev": 3.667
+   },
+   "peak_rss_mib": 29903,
+   "peak_gpu_mib": 7104,
+   "min_mem_available_mib": 24735,
+   "niah_accuracy": 1.0,
+   "multidoc_accuracy": 1.0,
+   "retention_accuracy": 1.0
+  },
+  "8192": {
+   "n_runs": 3,
+   "prompt_tokens": [
+    7328,
+    7328,
+    7328
+   ],
+   "prefill_tok_s_cold": {
+    "n": 1,
+    "mean": 579.6,
+    "min": 579.6,
+    "max": 579.6,
+    "median": 579.6,
+    "stdev": 0.0
+   },
+   "prefill_tok_s_warm": {
+    "n": 2,
+    "mean": 34026.8,
+    "min": 33158.4,
+    "max": 34895.2,
+    "median": 34026.8,
+    "stdev": 1228.103
+   },
+   "decode_tok_s": {
+    "n": 3,
+    "mean": 42.8,
+    "min": 42.0,
+    "max": 43.9,
+    "median": 42.5,
+    "stdev": 0.985
+   },
+   "ttft_s": {
+    "n": 3,
+    "mean": 4.358,
+    "min": 0.21,
+    "max": 12.643,
+    "median": 0.221,
+    "stdev": 7.175
+   },
+   "wall_s": {
+    "n": 3,
+    "mean": 5.433,
+    "min": 1.3,
+    "max": 13.7,
+    "median": 1.3,
+    "stdev": 7.159
+   },
+   "peak_rss_mib": 29903,
+   "peak_gpu_mib": 7104,
+   "min_mem_available_mib": 24718,
+   "niah_accuracy": 1.0,
+   "multidoc_accuracy": 1.0,
+   "retention_accuracy": 1.0
+  },
+  "16384": {
+   "n_runs": 3,
+   "prompt_tokens": [
+    14297,
+    14297,
+    14297
+   ],
+   "prefill_tok_s_cold": {
+    "n": 1,
+    "mean": 584.2,
+    "min": 584.2,
+    "max": 584.2,
+    "median": 584.2,
+    "stdev": 0.0
+   },
+   "prefill_tok_s_warm": {
+    "n": 2,
+    "mean": 63012.95,
+    "min": 61625.0,
+    "max": 64400.9,
+    "median": 63012.95,
+    "stdev": 1962.858
+   },
+   "decode_tok_s": {
+    "n": 3,
+    "mean": 40.667,
+    "min": 40.3,
+    "max": 41.4,
+    "median": 40.3,
+    "stdev": 0.635
+   },
+   "ttft_s": {
+    "n": 3,
+    "mean": 8.309,
+    "min": 0.222,
+    "max": 24.472,
+    "median": 0.232,
+    "stdev": 13.998
+   },
+   "wall_s": {
+    "n": 3,
+    "mean": 9.467,
+    "min": 1.4,
+    "max": 25.6,
+    "median": 1.4,
+    "stdev": 13.972
+   },
+   "peak_rss_mib": 29903,
+   "peak_gpu_mib": 7104,
+   "min_mem_available_mib": 24750,
+   "niah_accuracy": 1.0,
+   "multidoc_accuracy": 1.0,
+   "retention_accuracy": 1.0
+  },
+  "32768": {
+   "n_runs": 2,
+   "prompt_tokens": [
+    28482,
+    28482
+   ],
+   "prefill_tok_s_cold": {
+    "n": 1,
+    "mean": 580.9,
+    "min": 580.9,
+    "max": 580.9,
+    "median": 580.9,
+    "stdev": 0.0
+   },
+   "prefill_tok_s_warm": {
+    "n": 1,
+    "mean": 134349.1,
+    "min": 134349.1,
+    "max": 134349.1,
+    "median": 134349.1,
+    "stdev": 0.0
+   },
+   "decode_tok_s": {
+    "n": 2,
+    "mean": 40.1,
+    "min": 39.6,
+    "max": 40.6,
+    "median": 40.1,
+    "stdev": 0.707
+   },
+   "ttft_s": {
+    "n": 2,
+    "mean": 24.622,
+    "min": 0.212,
+    "max": 49.031,
+    "median": 24.622,
+    "stdev": 34.52
+   },
+   "wall_s": {
+    "n": 2,
+    "mean": 25.8,
+    "min": 1.4,
+    "max": 50.2,
+    "median": 25.8,
+    "stdev": 34.507
+   },
+   "peak_rss_mib": 29778,
+   "peak_gpu_mib": 7106,
+   "min_mem_available_mib": 24911,
+   "niah_accuracy": 1.0,
+   "multidoc_accuracy": 1.0,
+   "retention_accuracy": 1.0
+  },
+  "65536": {
+   "n_runs": 1,
+   "prompt_tokens": [
+    56807
+   ],
+   "prefill_tok_s_cold": {
+    "n": 1,
+    "mean": 575.2,
+    "min": 575.2,
+    "max": 575.2,
+    "median": 575.2,
+    "stdev": 0.0
+   },
+   "prefill_tok_s_warm": null,
+   "decode_tok_s": {
+    "n": 1,
+    "mean": 34.7,
+    "min": 34.7,
+    "max": 34.7,
+    "median": 34.7,
+    "stdev": 0.0
+   },
+   "ttft_s": {
+    "n": 1,
+    "mean": 98.759,
+    "min": 98.759,
+    "max": 98.759,
+    "median": 98.759,
+    "stdev": 0.0
+   },
+   "wall_s": {
+    "n": 1,
+    "mean": 103.7,
+    "min": 103.7,
+    "max": 103.7,
+    "median": 103.7,
+    "stdev": 0.0
+   },
+   "peak_rss_mib": 29652,
+   "peak_gpu_mib": 7110,
+   "min_mem_available_mib": 24957,
+   "niah_accuracy": 1.0,
+   "multidoc_accuracy": 1.0,
+   "retention_accuracy": 1.0
+  },
+  "131072": {
+   "n_runs": 1,
+   "prompt_tokens": [
+    113255
+   ],
+   "prefill_tok_s_cold": {
+    "n": 1,
+    "mean": 564.1,
+    "min": 564.1,
+    "max": 564.1,
+    "median": 564.1,
+    "stdev": 0.0
+   },
+   "prefill_tok_s_warm": null,
+   "decode_tok_s": {
+    "n": 1,
+    "mean": 35.1,
+    "min": 35.1,
+    "max": 35.1,
+    "median": 35.1,
+    "stdev": 0.0
+   },
+   "ttft_s": {
+    "n": 1,
+    "mean": 200.784,
+    "min": 200.784,
+    "max": 200.784,
+    "median": 200.784,
+    "stdev": 0.0
+   },
+   "wall_s": {
+    "n": 1,
+    "mean": 205.3,
+    "min": 205.3,
+    "max": 205.3,
+    "median": 205.3,
+    "stdev": 0.0
+   },
+   "peak_rss_mib": 29778,
+   "peak_gpu_mib": 7110,
+   "min_mem_available_mib": 24834,
+   "niah_accuracy": 1.0,
+   "multidoc_accuracy": 1.0,
+   "retention_accuracy": 1.0
+  },
+  "262144": {
+   "n_runs": 1,
+   "prompt_tokens": [
+    226192
+   ],
+   "prefill_tok_s_cold": {
+    "n": 1,
+    "mean": 543.7,
+    "min": 543.7,
+    "max": 543.7,
+    "median": 543.7,
+    "stdev": 0.0
+   },
+   "prefill_tok_s_warm": null,
+   "decode_tok_s": {
+    "n": 1,
+    "mean": 36.8,
+    "min": 36.8,
+    "max": 36.8,
+    "median": 36.8,
+    "stdev": 0.0
+   },
+   "ttft_s": {
+    "n": 1,
+    "mean": 416.02,
+    "min": 416.02,
+    "max": 416.02,
+    "median": 416.02,
+    "stdev": 0.0
+   },
+   "wall_s": {
+    "n": 1,
+    "mean": 417.3,
+    "min": 417.3,
+    "max": 417.3,
+    "median": 417.3,
+    "stdev": 0.0
+   },
+   "peak_rss_mib": 29841,
+   "peak_gpu_mib": 7110,
+   "min_mem_available_mib": 24714,
+   "niah_accuracy": 1.0,
+   "multidoc_accuracy": 1.0,
+   "retention_accuracy": 1.0
+  }
+ },
+ "sampler_summary": {
+  "n": 879,
+  "gpu_util_min": 0,
+  "gpu_util_max": 100,
+  "gpu_util_mean": 92.26,
+  "gpu_mem_mib_min": 7104,
+  "gpu_mem_mib_max": 7110,
+  "gpu_mem_mib_mean": 7108.84,
+  "cpu_pct_min": 0.1,
+  "cpu_pct_max": 52.2,
+  "cpu_pct_mean": 22.59,
+  "strata_cpu_pct_min": 0.0,
+  "strata_cpu_pct_max": 604.3,
+  "strata_cpu_pct_mean": 263.82,
+  "strata_rss_mib_min": 29527,
+  "strata_rss_mib_max": 29903,
+  "strata_rss_mib_mean": 29748.75,
+  "mem_available_mib_min": 24714,
+  "mem_available_mib_max": 25172,
+  "mem_available_mib_mean": 24892.28,
+  "swap_free_mib_min": 8191,
+  "swap_free_mib_max": 8191,
+  "swap_free_mib_mean": 8191.0
+ }
+}

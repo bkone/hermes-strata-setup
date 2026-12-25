@@ -1,0 +1,270 @@
+{
+ "started_iso": "2026-12-25T12:26:20-0500",
+ "host": "omarchy-rz",
+ "os_release": {
+  "cmd": "cat /etc/os-release",
+  "exit": 0,
+  "out": "NAME=\"Omarchy\"\nPRETTY_NAME=\"Omarchy\"\nID=omarchy\nID_LIKE=arch\nBUILD_ID=\"4.6.3\"\nVERSION_ID=\"4.6.3\"\nANSI_COLOR=\"38;2;158;206;106\"\nHOME_URL=\"https://omarchy.org/\"\nDOCUMENTATION_URL=\"https://learn.omacom.io/2/the-omarchy-manual\"\nSUPPORT_URL=\"https://discord.gg/tXFUdasqhY\"\nBUG_REPORT_URL=\"https://github.com/omacom/omarchy/issues\"\nLOGO=omarchy\n",
+  "err": ""
+ },
+ "uname": {
+  "cmd": "uname -a",
+  "exit": 0,
+  "out": "Linux omarchy-rz 7.3.10-6-omarchy #1 SMP PREEMPT_DYNAMIC Wed, 23 Dec 2026 09:56:18 +0000 x86_64 GNU/Linux\n",
+  "err": ""
+ },
+ "lscpu": {
+  "cmd": "lscpu",
+  "exit": 0,
+  "out": "Architecture:                            x86_64\nCPU op-mode(s):                          32-bit, 64-bit\nAddress sizes:                           39 bits physical, 48 bits virtual\nByte Order:                              Little Endian\nCPU(s):                                  12\nOn-line CPU(s) list:                     0-11\nVendor ID:                               GenuineIntel\nModel name:                              Intel(R) Core(TM) i7-10750H CPU @ 2.60GHz\nCPU family:                              6\nModel:                                   165\nThread(s) per core:                      2\nCore(s) per socket:                      6\nSocket(s):                               1\nStepping:                                2\nMicrocode version:                       0x100\nCPU(s) scaling MHz:                      64%\nCPU max MHz:                             5000.0000\nCPU min MHz:                             800.0000\nBogoMIPS:                                5199.98\nFlags:                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf pni pclmulqdq dtes64 monitor ds_cpl vmx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb ssbd ibrs ibpb stibp ibrs_enhanced tpr_shadow flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid mpx rdseed adx smap clflushopt intel_pt xsaveopt xsavec xgetbv1 xsaves dtherm ida arat pln pts hwp hwp_notify hwp_act_window hwp_epp vnmi pku ospke md_clear flush_l1d arch_capabilities\nVirtualization:                          VT-x\nL1d cache:                               192 KiB (6 instances)\nL1i cache:                               192 KiB (6 instances)\nL2 cache:                                1.5 MiB (6 instances)\nL3 cache:                                12 MiB (1 instance)\nNUMA node(s):                            1\nNUMA node0 CPU(s):                       0-11\nVulnerability Gather data sampling:      Mitigation; Microcode\nVulnerability Ghostwrite:                Not affected\nVulnerability Indirect target selection: Mitigation; Aligned branch/return thunks\nVulnerability Itlb multihit:             KVM: Mitigation: Split huge pages\nVulnerability L1tf:                      Not affected\nVulnerability Mds:                       Not affected\nVulnerability Meltdown:                  Not affected\nVulnerability Mmio stale data:           Mitigation; Clear CPU buffers; SMT vulnerable\nVulnerability Old microcode:             Not affected\nVulnerability Reg file data sampling:    Not affected\nVulnerability Retbleed:                  Mitigation; Enhanced IBRS\nVulnerability Spec rstack overflow:      Not affected\nVulnerability Spec store bypass:         Mitigation; Speculative Store Bypass disabled via prctl\nVulnerability Spectre v1:                Mitigation; usercopy/swapgs barriers and __user pointer sanitization\nVulnerability Spectre v2:                Mitigation; Enhanced / Automatic IBRS; IBPB conditional; PBRSB-eIBRS SW sequence; BHI SW loop, KVM SW loop\nVulnerability Srbds:                     Mitigation; Microcode\nVulnerability Tsa:                       Not affected\nVulnerability Tsx async abort:           Not affected\nVulnerability Vmscape:                   Mitigation; IBPB before exit to userspace\n",
+  "err": ""
+ },
+ "meminfo_head": {
+  "cmd": "head -5 /proc/meminfo",
+  "exit": 0,
+  "out": "MemTotal:       65687812 kB\nMemFree:         3257484 kB\nMemAvailable:   25481280 kB\nBuffers:            3724 kB\nCached:         46031568 kB\n",
+  "err": ""
+ },
+ "free": {
+  "cmd": "free -h",
+  "exit": 0,
+  "out": "               total        used        free      shared  buff/cache   available\nMem:            62Gi        38Gi       3.1Gi        20Gi        44Gi        24Gi\nSwap:          8.0Gi          0B       8.0Gi\n",
+  "err": ""
+ },
+ "swap": {
+  "cmd": "swapon --show",
+  "exit": 0,
+  "out": "NAME       TYPE      SIZE USED PRIO\n/dev/zram0 partition   8G   0B  100\n",
+  "err": ""
+ },
+ "disk": {
+  "cmd": "df -h / /home",
+  "exit": 0,
+  "out": "Filesystem        Size  Used Avail Use% Mounted on\n/dev/mapper/root  952G  184G  768G  20% /\n/dev/mapper/root  952G  184G  768G  20% /home\n",
+  "err": ""
+ },
+ "gpu_full": {
+  "cmd": "nvidia-smi",
+  "exit": 0,
+  "out": "Fri Dec 25 12:26:20 2026       \n+-----------------------------------------------------------------------------------------+\n| NVIDIA-SMI 620.85.02              KMD Version: 620.85.02     CUDA UMD Version: 13.5     |\n+-----------------------------------------+------------------------+----------------------+\n| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |\n| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |\n|                                         |                        |               MIG M. |\n|=========================================+========================+======================|\n|   0  NVIDIA GeForce RTX 2070 ...    Off |   00000000:01:00.0 Off |                  N/A |\n| N/A   74C    P0             57W /   80W |    7104MiB /   8192MiB |    100%      Default |\n|                                         |                        |                  N/A |\n+-----------------------------------------+------------------------+----------------------+\n\n+-----------------------------------------------------------------------------------------+\n| Processes:                                                                              |\n|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |\n|        ID   ID                                                               Usage      |\n|=========================================================================================|\n|    0   N/A  N/A            3571      C   ...nux-x86_64-cuda-cuda13/strata       7064MiB |\n+-----------------------------------------------------------------------------------------+\n",
+  "err": ""
+ },
+ "gpu_query": {
+  "cmd": "nvidia-smi --query-gpu=name,driver_version,memory.total,power.limit,compute_cap --format=csv",
+  "exit": 0,
+  "out": "name, driver_version, memory.total [MiB], power.limit [W], compute_cap\nNVIDIA GeForce RTX 2070 with Max-Q Design, 620.85.02, 8192 MiB, [N/A], 7.5\n",
+  "err": ""
+ },
+ "gpu_procs": {
+  "cmd": "nvidia-smi --query-compute-apps=pid,process_name,used_memory --format=csv",
+  "exit": 0,
+  "out": "pid, process_name, used_gpu_memory [MiB]\n3571, /home/bk/.local/share/strata/components/shapes/q4_lite/engine/0.1.84-linux-x86_64-cuda-cuda13/strata, 7064 MiB\n",
+  "err": ""
+ },
+ "cuda": {
+  "cmd": "nvcc --version",
+  "exit": 0,
+  "out": "nvcc: NVIDIA (R) Cuda compiler driver\nCopyright (c) 2005-2026 NVIDIA Corporation\nBuilt on Mon_Oct_12_19:25:48_PDT_2026\nCuda compilation tools, release 13.5, V13.5.37\nBuild cuda_13.5.r13.5/compiler.39125733_0\n",
+  "err": ""
+ },
+ "strata_version": {
+  "cmd": "strata --version",
+  "exit": 0,
+  "out": "strata 0.2.34 (build 0.1.84; python 3.12.15 at /home/bk/.local/share/strata/terminal/0.1.84/python/bin/python3.12)\n",
+  "err": ""
+ },
+ "strata_components": {
+  "cmd": "strata components",
+  "exit": 2,
+  "out": "strata components needs one of these:\n  verify        check required files for an installed profile\n  plan          read a component-package manifest and say whether it may be used here\n  backends      the OS and backend combinations that are committed to, and what is not\n  engine        which engine package in the local component folder this PC would start (never downloads)\n  update        the same as `strata update` (engine and Control)\n  rollback      return to the previous engine version the last update kept\n  engines       list the engines installed on this computer and which one is in use\n  use           switch to an installed engine (nothing is downloaded); `newest` goes back to following updates\n  remove        delete an installed engine (never the one in use); models and settings are not touched\n  install-file  install an engine package you downloaded yourself (no network; the package's signature is checked)\n  add-build     use an engine you built on this computer (./setup --build): added as a local, unsigned engine and used from now on; `strata components use newest` goes back\nAdd --help to one of them to see what it takes, for example: strata components verify --help\n",
+  "err": ""
+ },
+ "strata_models_list": {
+  "cmd": "strata models list",
+  "exit": 0,
+  "out": "qwen4-35b-a3b-compact  present  qwen4-35b-a3b-compact\n",
+  "err": ""
+ },
+ "hermes_version": {
+  "cmd": "hermes --version",
+  "exit": 0,
+  "out": "Hermes Agent v1.1.1+20.g789b194.dirty (2026.9.24) \u00b7 stable \u00b7 local 789b19489a70\nInstall directory: /home/bk/.hermes/hermes-agent\nInstall method: git\nPython: 3.14.9\nOpenAI SDK: 2.54.0\nUp to date\n",
+  "err": ""
+ },
+ "python": {
+  "cmd": "python3 --version",
+  "exit": 0,
+  "out": "Python 3.14.9\n",
+  "err": ""
+ },
+ "service_config": {
+  "path": "/home/bk/.config/strata/qwen4-compact-1m.service.json",
+  "json": {
+   "exe": "component:strata-q4-lite",
+   "args": [
+    "--pack",
+    "/home/bk/.local/share/strata/Strata-data/models/qwen4-35b-a3b/main/compact/pack",
+    "--native",
+    "/home/bk/.local/share/strata/Strata-data/models/qwen4-35b-a3b/main/compact/Compact.gguf",
+    "--native-dense-gguf",
+    "/home/bk/.local/share/strata/Strata-data/models/qwen4-35b-a3b/main/compact/Compact.gguf",
+    "--ple-gguf",
+    "/home/bk/.local/share/strata/Strata-data/models/qwen4-35b-a3b/Qwen4-35B-A3B-PLE-Q4.gguf",
+    "--expert-profile",
+    "/home/bk/.local/share/strata/Strata-data/models/qwen4-35b-a3b/main/compact/profile.bin",
+    "--ple-io",
+    "direct",
+    "--expert-cache",
+    "auto",
+    "--kv-grow",
+    "--prefill",
+    "4096",
+    "--kv",
+    "q4_0",
+    "--spec",
+    "2",
+    "--max-context",
+    "1048576",
+    "--kv-resident",
+    "20480",
+    "--vision"
+   ],
+   "cwd": "/home/bk/.local/share/strata/terminal/0.1.84",
+   "tokenizer": "/home/bk/.local/share/strata/Strata-data/models/qwen4-35b-a3b/main/compact/pack/tokenizer",
+   "model_name": "qwen4-35b-a3b-compact",
+   "arch": "qwen4exp_q4_lite",
+   "log": "/home/bk/.local/state/strata/launch/qwen4-compact-1m.engine.log",
+   "lib_dirs": [],
+   "port": 18924,
+   "drafting": "off",
+   "env": {
+    "STRATA_PREFILL_CPU_SHARE": "auto",
+    "STRATA_KV_GROW": "0"
+   },
+   "effort": "off",
+   "thinking": "off",
+   "ui_thinking_written": "off",
+   "qwen4_mtp": "/home/bk/.local/share/strata/Strata-data/models/qwen4-35b-a3b/main/compact/mtp/rt",
+   "qwen4_mtp_mode": "auto",
+   "qwen4_mtp_spec": 2,
+   "gpu": 0,
+   "gpus_asked": true,
+   "shape_title": "Qwen Qwen4-35B-A3B",
+   "args_written": [
+    "--pack",
+    "/home/bk/.local/share/strata/Strata-data/models/qwen4-35b-a3b/main/compact/pack",
+    "--native",
+    "/home/bk/.local/share/strata/Strata-data/models/qwen4-35b-a3b/main/compact/Compact.gguf",
+    "--native-dense-gguf",
+    "/home/bk/.local/share/strata/Strata-data/models/qwen4-35b-a3b/main/compact/Compact.gguf",
+    "--ple-gguf",
+    "/home/bk/.local/share/strata/Strata-data/models/qwen4-35b-a3b/Qwen4-35B-A3B-PLE-Q4.gguf",
+    "--expert-profile",
+    "/home/bk/.local/share/strata/Strata-data/models/qwen4-35b-a3b/main/compact/profile.bin",
+    "--ple-io",
+    "direct",
+    "--expert-cache",
+    "auto",
+    "--kv-grow",
+    "--prefill",
+    "4096",
+    "--kv",
+    "q4_0",
+    "--spec",
+    "2",
+    "--max-context",
+    "1048576",
+    "--kv-resident",
+    "20480",
+    "--vision"
+   ],
+   "state_epoch": 1,
+   "host": "127.0.0.1",
+   "open_browser": false,
+   "user_args": [
+    "--kv-resident",
+    "20480"
+   ],
+   "launch_set": [
+    "--kv-resident"
+   ],
+   "ui_effort_base": {
+    "effort": "high",
+    "thinking": "on",
+    "ui_thinking_written": "on"
+   },
+   "args_derived": [
+    "--pack",
+    "/home/bk/.local/share/strata/Strata-data/models/qwen4-35b-a3b/main/compact/pack",
+    "--native",
+    "/home/bk/.local/share/strata/Strata-data/models/qwen4-35b-a3b/main/compact/Compact.gguf",
+    "--native-dense-gguf",
+    "/home/bk/.local/share/strata/Strata-data/models/qwen4-35b-a3b/main/compact/Compact.gguf",
+    "--ple-gguf",
+    "/home/bk/.local/share/strata/Strata-data/models/qwen4-35b-a3b/Qwen4-35B-A3B-PLE-Q4.gguf",
+    "--expert-profile",
+    "/home/bk/.local/share/strata/Strata-data/models/qwen4-35b-a3b/main/compact/profile.bin",
+    "--ple-io",
+    "direct",
+    "--expert-cache",
+    "auto",
+    "--kv-grow",
+    "--prefill",
+    "4096",
+    "--kv",
+    "q4_0",
+    "--spec",
+    "2",
+    "--max-context",
+    "1048576",
+    "--kv-resident",
+    "20480",
+    "--vision"
+   ],
+   "vision": {
+    "exe": "/home/bk/.local/share/strata/components/shapes/q4_lite/engine/0.1.84-linux-x86_64-cuda-cuda13/strata-vision",
+    "mmproj": "/home/bk/.local/share/strata/Strata-data/models/qwen4-35b-a3b/main/compact/vision/mmproj-Qwen4-35B-A3B-Vision.gguf",
+    "model": "/home/bk/.local/share/strata/Strata-data/models/qwen4-35b-a3b/main/compact/Compact.gguf",
+    "gpu": false,
+    "max_tokens": 1024
+   }
+  }
+ },
+ "model_files": {
+  "cmd": "ls -la /home/bk/.local/share/strata/Strata-data/models/qwen4-35b-a3b/ /home/bk/.local/share/strata/Strata-data/models/qwen4-35b-a3b/main/compact/",
+  "exit": 0,
+  "out": "/home/bk/.local/share/strata/Strata-data/models/qwen4-35b-a3b/:\ntotal 27393824\ndrwxr-xr-x 1 bk bk         464 Dec 18 12:27 .\ndrwxr-xr-x 1 bk bk          26 Dec 18 12:12 ..\ndrwxr-xr-x 1 bk bk          14 Dec 18 12:27 main\n-rw-r--r-- 1 bk bk 15262613504 Dec 18 12:21 Qwen4-35B-A3B-Compact.strata\n-rw-r--r-- 1 bk bk          71 Dec 18 12:22 Qwen4-35B-A3B-Compact.strata.done\n-rw-r--r-- 1 bk bk   375226368 Dec 18 12:27 Qwen4-35B-A3B-MTP.strata\n-rw-r--r-- 1 bk bk          71 Dec 18 12:27 Qwen4-35B-A3B-MTP.strata.done\n-rw-r--r-- 1 bk bk 11520226288 Dec 18 12:26 Qwen4-35B-A3B-PLE-Q4.gguf\n-rw-r--r-- 1 bk bk          71 Dec 18 12:27 Qwen4-35B-A3B-PLE-Q4.gguf.done\n-rw-r--r-- 1 bk bk   893190144 Dec 18 12:27 Qwen4-35B-A3B-Vision.strata\n-rw-r--r-- 1 bk bk          71 Dec 18 12:27 Qwen4-35B-A3B-Vision.strata.done\n\n/home/bk/.local/share/strata/Strata-data/models/qwen4-35b-a3b/main/compact/:\ntotal 3502504\ndrwxr-xr-x 1 bk bk        128 Dec 20 18:32 .\ndrwxr-xr-x 1 bk bk         14 Dec 18 12:27 ..\n-rw-r--r-- 1 bk bk 3586473984 Dec 18 12:29 Compact.gguf\n-rw-r--r-- 1 bk bk        181 Dec 18 12:29 Compact.gguf.prepared.json\ndrwxr-xr-x 1 bk bk         76 Dec 18 12:27 hf\ndrwx------ 1 bk bk         32 Dec 18 12:29 mtp\ndrwxr-xr-x 1 bk bk        198 Dec 18 12:29 pack\n-rw-r--r-- 1 bk bk      81944 Dec 18 12:29 profile.bin\ndrwxr-xr-x 1 bk bk         64 Dec 20 18:32 vision\n",
+  "err": ""
+ },
+ "model_sizes": {
+  "cmd": "du -sh /home/bk/.local/share/strata/Strata-data/models/qwen4-35b-a3b/*",
+  "exit": 0,
+  "out": "6.0G\t/home/bk/.local/share/strata/Strata-data/models/qwen4-35b-a3b/main\n15G\t/home/bk/.local/share/strata/Strata-data/models/qwen4-35b-a3b/Qwen4-35B-A3B-Compact.strata\n4.0K\t/home/bk/.local/share/strata/Strata-data/models/qwen4-35b-a3b/Qwen4-35B-A3B-Compact.strata.done\n358M\t/home/bk/.local/share/strata/Strata-data/models/qwen4-35b-a3b/Qwen4-35B-A3B-MTP.strata\n4.0K\t/home/bk/.local/share/strata/Strata-data/models/qwen4-35b-a3b/Qwen4-35B-A3B-MTP.strata.done\n11G\t/home/bk/.local/share/strata/Strata-data/models/qwen4-35b-a3b/Qwen4-35B-A3B-PLE-Q4.gguf\n4.0K\t/home/bk/.local/share/strata/Strata-data/models/qwen4-35b-a3b/Qwen4-35B-A3B-PLE-Q4.gguf.done\n852M\t/home/bk/.local/share/strata/Strata-data/models/qwen4-35b-a3b/Qwen4-35B-A3B-Vision.strata\n4.0K\t/home/bk/.local/share/strata/Strata-data/models/qwen4-35b-a3b/Qwen4-35B-A3B-Vision.strata.done\n",
+  "err": ""
+ },
+ "engine_log_stats": {
+  "cmd": "grep -cE 'expert cache|KV streaming' /home/bk/.local/state/strata/launch/qwen4-compact-1m.engine.log",
+  "exit": 0,
+  "out": "2025\n",
+  "err": ""
+ },
+ "engine_log_tail": {
+  "cmd": "tail -c 2000 /home/bk/.local/state/strata/launch/qwen4-compact-1m.engine.log",
+  "exit": 0,
+  "out": "ta serve: KV streaming: 95.44% of 81160 block reads hit VRAM, 14.9 MiB read from RAM\nstrata serve: conversation cache: the reply this request replaces is not parked (9 tokens past the turn checkpoint at 1468)\nstrata serve: prompt 1473 tokens = 1468 reused + 5 read in 105 ms (47.7 tok/s), 5 generated in 200 ms (24.9 tok/s), drafts accepted 2 of 4, 1 checkpoints\nstrata serve: decode expert cache hit rate: 88.8% (1550 hits / 1745 lookups); 495 more read by the GPU over PCIe or from another GPU (22.1% of all 2240 routed)\nstrata serve: KV streaming: 96.96% of 121740 block reads hit VRAM, 14.9 MiB read from RAM\nstrata serve: prompt 1503 tokens = 1477 reused + 26 read in 489 ms (53.1 tok/s), 7 generated in 170 ms (41.2 tok/s), drafts accepted 4 of 4, 2 checkpoints\nstrata serve: checkpoint pool: this request took 1 checkpoint ready from the pool and allocated 0 fresh\nstrata serve: decode expert cache hit rate: 85.1% (1446 hits / 1699 lookups); 541 more read by the GPU over PCIe or from another GPU (24.2% of all 2240 routed)\nstrata serve: KV streaming: 98.43% of 241340 block reads hit VRAM, 15.2 MiB read from RAM\nstrata serve: conversation cache: parked 1509 tokens in 20.6 ms; parked=4 bytes=614057084 evictions=51 snapshot_bytes=210074564 reused_kv_bytes=0\nstrata serve: prompt 146679 tokens = 0 reused + 146679 read in 274715 ms (533.9 tok/s), 977 generated in 32160 ms (30.4 tok/s), drafts accepted 450 of 664, 6 checkpoints\nstrata serve: checkpoint pool: this request took 9 checkpoints ready from the pool and allocated 4 fresh\nstrata serve: decode expert cache hit rate: 82.7% (235246 hits / 284389 lookups); 96731 more read by the GPU over PCIe or from another GPU (25.4% of all 381120 routed)\nstrata serve: KV streaming: 92.08% of 6131240 block reads hit VRAM, 1955.5 MiB read from RAM\nstrata serve: suffix drafts: 65 windows, 130 of 203 drafts accepted\nstrata serve: conversation cache: the reply this request replaces is not parked (980 tokens past the turn checkpoint at 146675)\n",
+  "err": ""
+ },
+ "api_models": {
+  "cmd": "curl -s -m 15 http://127.0.0.1:18924/v1/models",
+  "exit": 0,
+  "out": "{\"object\": \"list\", \"data\": [{\"id\": \"qwen4-35b-a3b-compact\", \"object\": \"model\", \"created\": 1798166043, \"owned_by\": \"strata\", \"status\": {\"value\": \"loaded\"}, \"max_model_len\": 1048576, \"context_length\": 1048576, \"max_context_length\": 1048576, \"limit\": {\"context\": 1048576, \"output\": 1048568}, \"meta\": {\"n_ctx\": 1048576, \"llamaswap\": {\"max_output_tokens\": 1048568}}, \"architecture\": {\"input_modalities\": [\"text\", \"image\"], \"output_modalities\": [\"text\"]}}]}",
+  "err": ""
+ },
+ "proc_cmdline": {
+  "cmd": "ps -o pid,pcpu,pmem,rss,etime,args -p $(pgrep -f 'strata --serve' | head -1)",
+  "exit": 0,
+  "out": "    PID %CPU %MEM   RSS     ELAPSED COMMAND\n   3571  158 46.5 30557268 14:52:41 /home/bk/.local/share/strata/components/shapes/q4_lite/engine/0.1.84-linux-x86_64-cuda-cuda13/strata --serve --pack /home/bk/.local/share/strata/Strata-data/models/qwen4-35b-a3b/main/compact/pack --native /home/bk/.local/share/strata/Strata-data/models/qwen4-35b-a3b/main/compact/Compact.gguf --native-dense-gguf /home/bk/.local/share/strata/Strata-data/models/qwen4-35b-a3b/main/compact/Compact.gguf --ple-gguf /home/bk/.local/share/strata/Strata-data/models/qwen4-35b-a3b/Qwen4-35B-A3B-PLE-Q4.gguf --expert-profile /home/bk/.local/share/strata/Strata-data/models/qwen4-35b-a3b/main/compact/profile.bin --ple-io direct --expert-cache auto --kv-grow --prefill 4096 --kv q4_0 --max-context 1048576 --vision --kv-resident 20480 --conversation-cache-mib 15872 --mtp /home/bk/.local/share/strata/Strata-data/models/qwen4-35b-a3b/main/compact/mtp/rt --spec 3 --spec-long-ctx 3072\n",
+  "err": ""
+ },
+ "finished_iso": "2026-12-25T12:26:22-0500"
+}
