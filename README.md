@@ -4,6 +4,10 @@ I'm running Hermes Agent against a local Qwen4-35B-A3B Compact model on an older
 
 The surprising part is the speed: around **37 tokens/sec** during ordinary agent use, with observed long conversations reaching **260K tokens** on an 8 GB card.
 
+## Benchmark report
+
+A full reproducible benchmark of this setup — hardware baseline, controlled inference performance, a 30-minute soak, the 4K→256K long-context ladder, reasoning quality, and autonomous SWE tasks — was run on 2026-12-25. Results, methodology, harness scripts and raw data: [`benchmarks/2026-12-25/REPORT.md`](benchmarks/2026-12-25/REPORT.md).
+
 ## Quick specs
 
 | Component | My setup |

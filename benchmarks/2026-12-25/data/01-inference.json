@@ -1,0 +1,967 @@
+{
+ "started_iso": "2026-12-25T14:40:46-0500",
+ "model": "qwen4-35b-a3b-compact",
+ "records": [
+  {
+   "label": "short-run1",
+   "started_wall": 1798227646.324137,
+   "started_iso": "2026-12-25T14:40:47-0500",
+   "total_s": 1.281,
+   "ttft_s": 1.19,
+   "first_chunk_s": 1.19,
+   "decode_wall_s": 0.091,
+   "prompt_tokens": 86,
+   "completion_tokens": 4,
+   "cached_tokens": null,
+   "server_timings": null,
+   "finish_reason": "stop",
+   "text_head": "**5**",
+   "text_tail": "**5**",
+   "text_full": "**5**",
+   "text_len": 5,
+   "error": null,
+   "streamed": true,
+   "client_prefill_tok_s": 72.3,
+   "client_decode_tok_s": 44.0,
+   "client_e2e_tok_s": 70.3,
+   "engine": {
+    "expert_cache": {
+     "hit_rate_pct": 66.3,
+     "hits": 787,
+     "lookups": 1187
+    },
+    "kv_stream": {
+     "vram_hit_pct": 90.5,
+     "block_reads": 2420,
+     "ram_read_mib": 0.9
+    },
+    "request": {
+     "prompt_tokens": 86,
+     "reused_tokens": 0,
+     "read_tokens": 86,
+     "prefill_ms": 1033,
+     "prefill_tok_s": 83.3,
+     "gen_tokens": 4,
+     "gen_ms": 228,
+     "gen_tok_s": 17.6,
+     "drafts_accepted": 1,
+     "drafts_total": 4
+    },
+    "park": {
+     "tokens": 240453,
+     "ms": 234.3
+    }
+   },
+   "meta": {
+    "profile": "short",
+    "repeat": 1,
+    "nonce": "Ref-85880b4973: "
+   }
+  },
+  {
+   "label": "short-run2",
+   "started_wall": 1798227650.6060183,
+   "started_iso": "2026-12-25T14:40:51-0500",
+   "total_s": 1.024,
+   "ttft_s": 0.931,
+   "first_chunk_s": 0.931,
+   "decode_wall_s": 0.093,
+   "prompt_tokens": 84,
+   "completion_tokens": 4,
+   "cached_tokens": null,
+   "server_timings": null,
+   "finish_reason": "stop",
+   "text_head": "**5**",
+   "text_tail": "**5**",
+   "text_full": "**5**",
+   "text_len": 5,
+   "error": null,
+   "streamed": true,
+   "client_prefill_tok_s": 90.2,
+   "client_decode_tok_s": 43.0,
+   "client_e2e_tok_s": 85.9,
+   "engine": {
+    "expert_cache": {
+     "hit_rate_pct": 73.3,
+     "hits": 945,
+     "lookups": 1289
+    },
+    "kv_stream": {
+     "vram_hit_pct": 90.68,
+     "block_reads": 2360,
+     "ram_read_mib": 0.9
+    },
+    "request": {
+     "prompt_tokens": 84,
+     "reused_tokens": 0,
+     "read_tokens": 84,
+     "prefill_ms": 793,
+     "prefill_tok_s": 106.0,
+     "gen_tokens": 4,
+     "gen_ms": 216,
+     "gen_tok_s": 18.5,
+     "drafts_accepted": 1,
+     "drafts_total": 4
+    },
+    "park": {
+     "tokens": 89,
+     "ms": 13.1
+    }
+   },
+   "meta": {
+    "profile": "short",
+    "repeat": 2,
+    "nonce": "Ref-8cbc6131d8: "
+   }
+  },
+  {
+   "label": "short-run3",
+   "started_wall": 1798227654.6308796,
+   "started_iso": "2026-12-25T14:40:55-0500",
+   "total_s": 0.982,
+   "ttft_s": 0.905,
+   "first_chunk_s": 0.905,
+   "decode_wall_s": 0.077,
+   "prompt_tokens": 84,
+   "completion_tokens": 4,
+   "cached_tokens": null,
+   "server_timings": null,
+   "finish_reason": "stop",
+   "text_head": "**5**",
+   "text_tail": "**5**",
+   "text_full": "**5**",
+   "text_len": 5,
+   "error": null,
+   "streamed": true,
+   "client_prefill_tok_s": 92.8,
+   "client_decode_tok_s": 51.9,
+   "client_e2e_tok_s": 89.6,
+   "engine": {
+    "expert_cache": {
+     "hit_rate_pct": 83.4,
+     "hits": 1258,
+     "lookups": 1509
+    },
+    "kv_stream": {
+     "vram_hit_pct": 90.68,
+     "block_reads": 2360,
+     "ram_read_mib": 0.9
+    },
+    "request": {
+     "prompt_tokens": 84,
+     "reused_tokens": 0,
+     "read_tokens": 84,
+     "prefill_ms": 784,
+     "prefill_tok_s": 107.2,
+     "gen_tokens": 4,
+     "gen_ms": 182,
+     "gen_tok_s": 21.9,
+     "drafts_accepted": 1,
+     "drafts_total": 4
+    },
+    "park": {
+     "tokens": 87,
+     "ms": 13.1
+    }
+   },
+   "meta": {
+    "profile": "short",
+    "repeat": 3,
+    "nonce": "Ref-eab43b59a8: "
+   }
+  },
+  {
+   "label": "medium-run1",
+   "started_wall": 1798227658.613672,
+   "started_iso": "2026-12-25T14:40:59-0500",
+   "total_s": 1.246,
+   "ttft_s": 1.246,
+   "first_chunk_s": 1.246,
+   "decode_wall_s": 0.0,
+   "prompt_tokens": 300,
+   "completion_tokens": 2,
+   "cached_tokens": null,
+   "server_timings": null,
+   "finish_reason": "stop",
+   "text_head": "Modified",
+   "text_tail": "Modified",
+   "text_full": "Modified",
+   "text_len": 8,
+   "error": null,
+   "streamed": true,
+   "client_prefill_tok_s": 240.8,
+   "client_e2e_tok_s": 242.3,
+   "engine": {
+    "expert_cache": {
+     "hit_rate_pct": 74.8,
+     "hits": 551,
+     "lookups": 737
+    },
+    "kv_stream": {
+     "vram_hit_pct": 87.38,
+     "block_reads": 6020,
+     "ram_read_mib": 3.1
+    },
+    "request": {
+     "prompt_tokens": 300,
+     "reused_tokens": 0,
+     "read_tokens": 300,
+     "prefill_ms": 1105,
+     "prefill_tok_s": 271.6,
+     "gen_tokens": 2,
+     "gen_ms": 124,
+     "gen_tok_s": 16.1,
+     "drafts_accepted": 0,
+     "drafts_total": 2
+    },
+    "park": {
+     "tokens": 87,
+     "ms": 13.3
+    }
+   },
+   "meta": {
+    "profile": "medium",
+    "repeat": 1,
+    "nonce": "Ref-80729727d5: "
+   }
+  },
+  {
+   "label": "medium-run2",
+   "started_wall": 1798227662.8605833,
+   "started_iso": "2026-12-25T14:41:05-0500",
+   "total_s": 2.437,
+   "ttft_s": 1.209,
+   "first_chunk_s": 1.209,
+   "decode_wall_s": 1.228,
+   "prompt_tokens": 299,
+   "completion_tokens": 45,
+   "cached_tokens": null,
+   "server_timings": null,
+   "finish_reason": "stop",
+   "text_head": "Based on the passage, the **Modified** state allows a core to write to a line without any bus transaction, because the line is dirty and exists only in that core's cache with no other cache holding a copy.",
+   "text_tail": " on the passage, the **Modified** state allows a core to write to a line without any bus transaction, because the line is dirty and exists only in that core's cache with no other cache holding a copy.",
+   "text_full": "Based on the passage, the **Modified** state allows a core to write to a line without any bus transaction, because the line is dirty and exists only in that core's cache with no other cache holding a copy.",
+   "text_len": 205,
+   "error": null,
+   "streamed": true,
+   "client_prefill_tok_s": 247.3,
+   "client_decode_tok_s": 36.6,
+   "client_e2e_tok_s": 141.2,
+   "engine": {
+    "expert_cache": {
+     "hit_rate_pct": 64.9,
+     "hits": 5418,
+     "lookups": 8342
+    },
+    "kv_stream": {
+     "vram_hit_pct": 97.94,
+     "block_reads": 41810,
+     "ram_read_mib": 3.5
+    },
+    "request": {
+     "prompt_tokens": 299,
+     "reused_tokens": 0,
+     "read_tokens": 299,
+     "prefill_ms": 1078,
+     "prefill_tok_s": 277.3,
+     "gen_tokens": 45,
+     "gen_ms": 1343,
+     "gen_tok_s": 33.5,
+     "drafts_accepted": 31,
+     "drafts_total": 34
+    },
+    "park": {
+     "tokens": 301,
+     "ms": 13.9
+    },
+    "suffix_drafts": {
+     "windows": 4,
+     "accepted": 14,
+     "total": 16
+    }
+   },
+   "meta": {
+    "profile": "medium",
+    "repeat": 2,
+    "nonce": "Ref-a794273d7a: "
+   }
+  },
+  {
+   "label": "medium-run3",
+   "started_wall": 1798227668.2986696,
+   "started_iso": "2026-12-25T14:41:10-0500",
+   "total_s": 2.232,
+   "ttft_s": 1.167,
+   "first_chunk_s": 1.167,
+   "decode_wall_s": 1.065,
+   "prompt_tokens": 297,
+   "completion_tokens": 45,
+   "cached_tokens": null,
+   "server_timings": null,
+   "finish_reason": "stop",
+   "text_head": "Based on the passage, the **Modified** state allows a core to write to a line without any bus transaction, because the line is dirty and exists only in that core's cache with no other cache holding a copy.",
+   "text_tail": " on the passage, the **Modified** state allows a core to write to a line without any bus transaction, because the line is dirty and exists only in that core's cache with no other cache holding a copy.",
+   "text_full": "Based on the passage, the **Modified** state allows a core to write to a line without any bus transaction, because the line is dirty and exists only in that core's cache with no other cache holding a copy.",
+   "text_len": 205,
+   "error": null,
+   "streamed": true,
+   "client_prefill_tok_s": 254.5,
+   "client_decode_tok_s": 42.3,
+   "client_e2e_tok_s": 153.2,
+   "engine": {
+    "expert_cache": {
+     "hit_rate_pct": 83.2,
+     "hits": 8606,
+     "lookups": 10338
+    },
+    "kv_stream": {
+     "vram_hit_pct": 97.84,
+     "block_reads": 39880,
+     "ram_read_mib": 3.5
+    },
+    "request": {
+     "prompt_tokens": 297,
+     "reused_tokens": 0,
+     "read_tokens": 297,
+     "prefill_ms": 1055,
+     "prefill_tok_s": 281.4,
+     "gen_tokens": 45,
+     "gen_ms": 1162,
+     "gen_tok_s": 38.7,
+     "drafts_accepted": 29,
+     "drafts_total": 30
+    },
+    "park": {
+     "tokens": 343,
+     "ms": 13.1
+    }
+   },
+   "meta": {
+    "profile": "medium",
+    "repeat": 3,
+    "nonce": "Ref-9cdb333be8: "
+   }
+  },
+  {
+   "label": "long-run1",
+   "started_wall": 1798227673.5310564,
+   "started_iso": "2026-12-25T14:41:15-0500",
+   "total_s": 2.366,
+   "ttft_s": 1.344,
+   "first_chunk_s": 1.344,
+   "decode_wall_s": 1.021,
+   "prompt_tokens": 440,
+   "completion_tokens": 37,
+   "cached_tokens": null,
+   "server_timings": null,
+   "finish_reason": "stop",
+   "text_head": "The three failure types Raft is designed to tolerate, in order, are leader failure, follower failure, and network partition. Raft requires that elected leaders contain all committed entries.",
+   "text_tail": "The three failure types Raft is designed to tolerate, in order, are leader failure, follower failure, and network partition. Raft requires that elected leaders contain all committed entries.",
+   "text_full": "The three failure types Raft is designed to tolerate, in order, are leader failure, follower failure, and network partition. Raft requires that elected leaders contain all committed entries.",
+   "text_len": 190,
+   "error": null,
+   "streamed": true,
+   "client_prefill_tok_s": 327.4,
+   "client_decode_tok_s": 36.2,
+   "client_e2e_tok_s": 201.6,
+   "engine": {
+    "expert_cache": {
+     "hit_rate_pct": 80.3,
+     "hits": 7343,
+     "lookups": 9150
+    },
+    "kv_stream": {
+     "vram_hit_pct": 97.77,
+     "block_reads": 53850,
+     "ram_read_mib": 4.8
+    },
+    "request": {
+     "prompt_tokens": 440,
+     "reused_tokens": 0,
+     "read_tokens": 440,
+     "prefill_ms": 1222,
+     "prefill_tok_s": 360.2,
+     "gen_tokens": 37,
+     "gen_ms": 1129,
+     "gen_tok_s": 32.8,
+     "drafts_accepted": 22,
+     "drafts_total": 28
+    },
+    "park": {
+     "tokens": 341,
+     "ms": 13.2
+    }
+   },
+   "meta": {
+    "profile": "long",
+    "repeat": 1,
+    "nonce": "Ref-3609dedb88: "
+   }
+  },
+  {
+   "label": "long-run2",
+   "started_wall": 1798227678.8975928,
+   "started_iso": "2026-12-25T14:41:20-0500",
+   "total_s": 2.018,
+   "ttft_s": 1.287,
+   "first_chunk_s": 1.287,
+   "decode_wall_s": 0.731,
+   "prompt_tokens": 439,
+   "completion_tokens": 32,
+   "cached_tokens": null,
+   "server_timings": null,
+   "finish_reason": "stop",
+   "text_head": "Raft is designed to tolerate leader failure, follower failure, and network partition, in that order. Raft requires that elected leaders contain all committed entries.",
+   "text_tail": "Raft is designed to tolerate leader failure, follower failure, and network partition, in that order. Raft requires that elected leaders contain all committed entries.",
+   "text_full": "Raft is designed to tolerate leader failure, follower failure, and network partition, in that order. Raft requires that elected leaders contain all committed entries.",
+   "text_len": 166,
+   "error": null,
+   "streamed": true,
+   "client_prefill_tok_s": 341.1,
+   "client_decode_tok_s": 43.8,
+   "client_e2e_tok_s": 233.4,
+   "engine": {
+    "expert_cache": {
+     "hit_rate_pct": 86.1,
+     "hits": 6893,
+     "lookups": 8009
+    },
+    "kv_stream": {
+     "vram_hit_pct": 97.27,
+     "block_reads": 43220,
+     "ram_read_mib": 4.8
+    },
+    "request": {
+     "prompt_tokens": 439,
+     "reused_tokens": 0,
+     "read_tokens": 439,
+     "prefill_ms": 1172,
+     "prefill_tok_s": 374.5,
+     "gen_tokens": 32,
+     "gen_ms": 830,
+     "gen_tok_s": 38.6,
+     "drafts_accepted": 20,
+     "drafts_total": 22
+    },
+    "park": {
+     "tokens": 476,
+     "ms": 13.1
+    }
+   },
+   "meta": {
+    "profile": "long",
+    "repeat": 2,
+    "nonce": "Ref-a70ec5df29: "
+   }
+  },
+  {
+   "label": "long-run3",
+   "started_wall": 1798227683.9164279,
+   "started_iso": "2026-12-25T14:41:26-0500",
+   "total_s": 2.438,
+   "ttft_s": 1.265,
+   "first_chunk_s": 1.265,
+   "decode_wall_s": 1.173,
+   "prompt_tokens": 440,
+   "completion_tokens": 48,
+   "cached_tokens": null,
+   "server_timings": null,
+   "finish_reason": "stop",
+   "text_head": "Raft is designed to tolerate leader failure, follower failure, and network partition, in that order. Raft requires that elected leaders contain all committed entries, enforced through a restriction on candidate votes based on log up-to-dateness.",
+   "text_tail": "follower failure, and network partition, in that order. Raft requires that elected leaders contain all committed entries, enforced through a restriction on candidate votes based on log up-to-dateness.",
+   "text_full": "Raft is designed to tolerate leader failure, follower failure, and network partition, in that order. Raft requires that elected leaders contain all committed entries, enforced through a restriction on candidate votes based on log up-to-dateness.",
+   "text_len": 245,
+   "error": null,
+   "streamed": true,
+   "client_prefill_tok_s": 347.8,
+   "client_decode_tok_s": 40.9,
+   "client_e2e_tok_s": 200.2,
+   "engine": {
+    "expert_cache": {
+     "hit_rate_pct": 85.9,
+     "hits": 10484,
+     "lookups": 12208
+    },
+    "kv_stream": {
+     "vram_hit_pct": 98.11,
+     "block_reads": 65010,
+     "ram_read_mib": 5.0
+    },
+    "request": {
+     "prompt_tokens": 440,
+     "reused_tokens": 0,
+     "read_tokens": 440,
+     "prefill_ms": 1156,
+     "prefill_tok_s": 380.7,
+     "gen_tokens": 48,
+     "gen_ms": 1266,
+     "gen_tok_s": 37.9,
+     "drafts_accepted": 30,
+     "drafts_total": 34
+    },
+    "park": {
+     "tokens": 470,
+     "ms": 13.2
+    }
+   },
+   "meta": {
+    "profile": "long",
+    "repeat": 3,
+    "nonce": "Ref-7acfe20470: "
+   }
+  },
+  {
+   "label": "cache-2k-attempt1",
+   "started_wall": 1798227689.3554485,
+   "started_iso": "2026-12-25T14:41:32-0500",
+   "total_s": 2.731,
+   "ttft_s": 2.633,
+   "first_chunk_s": 2.633,
+   "decode_wall_s": 0.099,
+   "prompt_tokens": 1473,
+   "completion_tokens": 3,
+   "cached_tokens": null,
+   "server_timings": null,
+   "finish_reason": "stop",
+   "text_head": "41",
+   "text_tail": "41",
+   "text_full": "41",
+   "text_len": 2,
+   "error": null,
+   "streamed": true,
+   "client_prefill_tok_s": 559.4,
+   "client_decode_tok_s": 30.3,
+   "client_e2e_tok_s": 540.4,
+   "engine": {
+    "expert_cache": {
+     "hit_rate_pct": 59.6,
+     "hits": 626,
+     "lookups": 1050
+    },
+    "kv_stream": {
+     "vram_hit_pct": 90.88,
+     "block_reads": 40560,
+     "ram_read_mib": 14.9
+    },
+    "request": {
+     "prompt_tokens": 1473,
+     "reused_tokens": 0,
+     "read_tokens": 1473,
+     "prefill_ms": 2477,
+     "prefill_tok_s": 594.7,
+     "gen_tokens": 3,
+     "gen_ms": 238,
+     "gen_tok_s": 12.6,
+     "drafts_accepted": 0,
+     "drafts_total": 4
+    },
+    "park": {
+     "tokens": 487,
+     "ms": 14.0
+    }
+   },
+   "meta": {
+    "test": "identical-prompt-repeat",
+    "attempt": 1
+   }
+  },
+  {
+   "label": "cache-2k-attempt2",
+   "started_wall": 1798227694.0873773,
+   "started_iso": "2026-12-25T14:41:34-0500",
+   "total_s": 0.382,
+   "ttft_s": 0.293,
+   "first_chunk_s": 0.293,
+   "decode_wall_s": 0.089,
+   "prompt_tokens": 1473,
+   "completion_tokens": 3,
+   "cached_tokens": null,
+   "server_timings": null,
+   "finish_reason": "stop",
+   "text_head": "41",
+   "text_tail": "41",
+   "text_full": "41",
+   "text_len": 2,
+   "error": null,
+   "streamed": true,
+   "client_prefill_tok_s": 5027.3,
+   "client_decode_tok_s": 33.7,
+   "client_e2e_tok_s": 3864.5,
+   "engine": {
+    "expert_cache": {
+     "hit_rate_pct": 74.2,
+     "hits": 980,
+     "lookups": 1321
+    },
+    "kv_stream": {
+     "vram_hit_pct": 95.44,
+     "block_reads": 81120,
+     "ram_read_mib": 14.9
+    },
+    "request": {
+     "prompt_tokens": 1473,
+     "reused_tokens": 1468,
+     "read_tokens": 5,
+     "prefill_ms": 126,
+     "prefill_tok_s": 39.7,
+     "gen_tokens": 3,
+     "gen_ms": 240,
+     "gen_tok_s": 12.5,
+     "drafts_accepted": 0,
+     "drafts_total": 4
+    }
+   },
+   "meta": {
+    "test": "identical-prompt-repeat",
+    "attempt": 2
+   }
+  },
+  {
+   "label": "cache-2k-attempt3",
+   "started_wall": 1798227696.4699404,
+   "started_iso": "2026-12-25T14:41:36-0500",
+   "total_s": 0.376,
+   "ttft_s": 0.294,
+   "first_chunk_s": 0.294,
+   "decode_wall_s": 0.081,
+   "prompt_tokens": 1473,
+   "completion_tokens": 3,
+   "cached_tokens": null,
+   "server_timings": null,
+   "finish_reason": "stop",
+   "text_head": "41",
+   "text_tail": "41",
+   "text_full": "41",
+   "text_len": 2,
+   "error": null,
+   "streamed": true,
+   "client_prefill_tok_s": 5010.2,
+   "client_decode_tok_s": 37.0,
+   "client_e2e_tok_s": 3929.8,
+   "engine": {
+    "expert_cache": {
+     "hit_rate_pct": 79.4,
+     "hits": 1157,
+     "lookups": 1457
+    },
+    "kv_stream": {
+     "vram_hit_pct": 96.96,
+     "block_reads": 121680,
+     "ram_read_mib": 14.9
+    },
+    "request": {
+     "prompt_tokens": 1473,
+     "reused_tokens": 1468,
+     "read_tokens": 5,
+     "prefill_ms": 125,
+     "prefill_tok_s": 40.0,
+     "gen_tokens": 3,
+     "gen_ms": 235,
+     "gen_tok_s": 12.8,
+     "drafts_accepted": 0,
+     "drafts_total": 4
+    }
+   },
+   "meta": {
+    "test": "identical-prompt-repeat",
+    "attempt": 3
+   }
+  },
+  {
+   "label": "multiturn-turn1",
+   "started_wall": 1798227698.8466027,
+   "started_iso": "2026-12-25T14:41:39-0500",
+   "total_s": 0.336,
+   "ttft_s": 0.253,
+   "first_chunk_s": 0.253,
+   "decode_wall_s": 0.083,
+   "prompt_tokens": 1473,
+   "completion_tokens": 3,
+   "cached_tokens": null,
+   "server_timings": null,
+   "finish_reason": "stop",
+   "text_head": "41",
+   "text_tail": "41",
+   "text_full": "41",
+   "text_len": 2,
+   "error": null,
+   "streamed": true,
+   "client_prefill_tok_s": 5822.1,
+   "client_decode_tok_s": 36.1,
+   "client_e2e_tok_s": 4390.4,
+   "engine": {
+    "expert_cache": {
+     "hit_rate_pct": 82.5,
+     "hits": 1294,
+     "lookups": 1569
+    },
+    "kv_stream": {
+     "vram_hit_pct": 97.72,
+     "block_reads": 162240,
+     "ram_read_mib": 14.9
+    },
+    "request": {
+     "prompt_tokens": 1473,
+     "reused_tokens": 1468,
+     "read_tokens": 5,
+     "prefill_ms": 116,
+     "prefill_tok_s": 43.0,
+     "gen_tokens": 3,
+     "gen_ms": 204,
+     "gen_tok_s": 14.7,
+     "drafts_accepted": 0,
+     "drafts_total": 4
+    }
+   }
+  },
+  {
+   "label": "multiturn-turn2",
+   "started_wall": 1798227699.1829329,
+   "started_iso": "2026-12-25T14:41:39-0500",
+   "total_s": 0.698,
+   "ttft_s": 0.615,
+   "first_chunk_s": 0.615,
+   "decode_wall_s": 0.083,
+   "prompt_tokens": 1501,
+   "completion_tokens": 5,
+   "cached_tokens": null,
+   "server_timings": null,
+   "finish_reason": "stop",
+   "text_head": "20.5",
+   "text_tail": "20.5",
+   "text_full": "20.5",
+   "text_len": 4,
+   "error": null,
+   "streamed": true,
+   "client_prefill_tok_s": 2440.7,
+   "client_decode_tok_s": 60.2,
+   "client_e2e_tok_s": 2158.5,
+   "engine": {
+    "expert_cache": {
+     "hit_rate_pct": 79.0,
+     "hits": 1188,
+     "lookups": 1503
+    },
+    "kv_stream": {
+     "vram_hit_pct": 98.66,
+     "block_reads": 281680,
+     "ram_read_mib": 15.2
+    },
+    "request": {
+     "prompt_tokens": 1501,
+     "reused_tokens": 1475,
+     "read_tokens": 26,
+     "prefill_ms": 495,
+     "prefill_tok_s": 52.5,
+     "gen_tokens": 5,
+     "gen_ms": 187,
+     "gen_tok_s": 26.8,
+     "drafts_accepted": 2,
+     "drafts_total": 4
+    }
+   }
+  }
+ ],
+ "sampler_summary": {
+  "n": 53,
+  "gpu_util_min": 0,
+  "gpu_util_max": 100,
+  "gpu_util_mean": 36.57,
+  "gpu_mem_mib_min": 7110,
+  "gpu_mem_mib_max": 7110,
+  "gpu_mem_mib_mean": 7110.0,
+  "cpu_pct_min": 0.2,
+  "cpu_pct_max": 50.7,
+  "cpu_pct_mean": 17.9,
+  "strata_cpu_pct_min": 0.0,
+  "strata_cpu_pct_max": 590.9,
+  "strata_cpu_pct_mean": 202.41,
+  "strata_rss_mib_min": 29464,
+  "strata_rss_mib_max": 29841,
+  "strata_rss_mib_mean": 29626.11,
+  "mem_available_mib_min": 24821,
+  "mem_available_mib_max": 25238,
+  "mem_available_mib_mean": 24983.92,
+  "swap_free_mib_min": 8191,
+  "swap_free_mib_max": 8191,
+  "swap_free_mib_mean": 8191.0
+ },
+ "stats_by_profile": {
+  "short": {
+   "ttft_s": {
+    "n": 3,
+    "mean": 1.009,
+    "min": 0.905,
+    "max": 1.19,
+    "median": 0.931,
+    "stdev": 0.158
+   },
+   "total_s": {
+    "n": 3,
+    "mean": 1.096,
+    "min": 0.982,
+    "max": 1.281,
+    "median": 1.024,
+    "stdev": 0.162
+   },
+   "client_prefill_tok_s": {
+    "n": 3,
+    "mean": 85.1,
+    "min": 72.3,
+    "max": 92.8,
+    "median": 90.2,
+    "stdev": 11.161
+   },
+   "client_decode_tok_s": {
+    "n": 3,
+    "mean": 46.3,
+    "min": 43.0,
+    "max": 51.9,
+    "median": 44.0,
+    "stdev": 4.875
+   },
+   "client_e2e_tok_s": {
+    "n": 3,
+    "mean": 81.933,
+    "min": 70.3,
+    "max": 89.6,
+    "median": 85.9,
+    "stdev": 10.243
+   },
+   "_label": "short",
+   "_runs": 3
+  },
+  "medium": {
+   "ttft_s": {
+    "n": 3,
+    "mean": 1.207,
+    "min": 1.167,
+    "max": 1.246,
+    "median": 1.209,
+    "stdev": 0.04
+   },
+   "total_s": {
+    "n": 3,
+    "mean": 1.972,
+    "min": 1.246,
+    "max": 2.437,
+    "median": 2.232,
+    "stdev": 0.637
+   },
+   "client_prefill_tok_s": {
+    "n": 3,
+    "mean": 247.533,
+    "min": 240.8,
+    "max": 254.5,
+    "median": 247.3,
+    "stdev": 6.853
+   },
+   "client_decode_tok_s": {
+    "n": 2,
+    "mean": 39.45,
+    "min": 36.6,
+    "max": 42.3,
+    "median": 39.45,
+    "stdev": 4.031
+   },
+   "client_e2e_tok_s": {
+    "n": 3,
+    "mean": 178.9,
+    "min": 141.2,
+    "max": 242.3,
+    "median": 153.2,
+    "stdev": 55.233
+   },
+   "_label": "medium",
+   "_runs": 3
+  },
+  "long": {
+   "ttft_s": {
+    "n": 3,
+    "mean": 1.299,
+    "min": 1.265,
+    "max": 1.344,
+    "median": 1.287,
+    "stdev": 0.041
+   },
+   "total_s": {
+    "n": 3,
+    "mean": 2.274,
+    "min": 2.018,
+    "max": 2.438,
+    "median": 2.366,
+    "stdev": 0.225
+   },
+   "client_prefill_tok_s": {
+    "n": 3,
+    "mean": 338.767,
+    "min": 327.4,
+    "max": 347.8,
+    "median": 341.1,
+    "stdev": 10.398
+   },
+   "client_decode_tok_s": {
+    "n": 3,
+    "mean": 40.3,
+    "min": 36.2,
+    "max": 43.8,
+    "median": 40.9,
+    "stdev": 3.835
+   },
+   "client_e2e_tok_s": {
+    "n": 3,
+    "mean": 211.733,
+    "min": 200.2,
+    "max": 233.4,
+    "median": 201.6,
+    "stdev": 18.777
+   },
+   "_label": "long",
+   "_runs": 3
+  }
+ },
+ "stats_cache": {
+  "ttft_s": {
+   "n": 3,
+   "mean": 1.073,
+   "min": 0.293,
+   "max": 2.633,
+   "median": 0.294,
+   "stdev": 1.351
+  },
+  "total_s": {
+   "n": 3,
+   "mean": 1.163,
+   "min": 0.376,
+   "max": 2.731,
+   "median": 0.382,
+   "stdev": 1.358
+  },
+  "client_prefill_tok_s": {
+   "n": 3,
+   "mean": 3532.3,
+   "min": 559.4,
+   "max": 5027.3,
+   "median": 5010.2,
+   "stdev": 2574.621
+  },
+  "client_decode_tok_s": {
+   "n": 3,
+   "mean": 33.667,
+   "min": 30.3,
+   "max": 37.0,
+   "median": 33.7,
+   "stdev": 3.35
+  },
+  "client_e2e_tok_s": {
+   "n": 3,
+   "mean": 2778.233,
+   "min": 540.4,
+   "max": 3929.8,
+   "median": 3864.5,
+   "stdev": 1938.296
+  },
+  "_label": "cache-2k",
+  "_runs": 3
+ }
+}

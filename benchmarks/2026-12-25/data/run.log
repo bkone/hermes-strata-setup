@@ -1,0 +1,356 @@
+=== START phase0_baseline.py 2026-12-25T12:26:20-05:00 ===
+phase0: wrote /home/bk/Projects/hermes-strata-setup/benchmarks/2026-12-25/data/00-baseline.json
+=== EXIT phase0_baseline.py code=0 2026-12-25T12:26:22-05:00 ===
+=== START phase1_inference.py 2026-12-25T12:26:22-05:00 ===
+phase1: short run1: ttft=32.884s prefill=2.5 decode=None tps total=32.899s
+phase1: short run2: ttft=17.572s prefill=4.8 decode=31.5 tps total=17.699s
+phase1: short run3: ttft=102.691s prefill=0.8 decode=None tps total=102.707s
+phase1: medium run1: ttft=25.353s prefill=11.8 decode=None tps total=25.364s
+phase1: medium run2: ttft=34.474s prefill=8.7 decode=30.0 tps total=35.974s
+phase1: medium run3: ttft=40.437s prefill=7.4 decode=None tps total=40.447s
+phase1: long run1: ttft=10.608s prefill=41.6 decode=32.2 tps total=11.571s
+phase1: long run2: ttft=20.623s prefill=21.3 decode=29.8 tps total=21.699s
+phase1: long run3: ttft=226.059s prefill=1.9 decode=31.7 tps total=227.227s
+phase1: cache-2k attempt1: ttft=58.428s cached=None reused=0 total=58.538s
+phase1: cache-2k attempt2: ttft=31.338s cached=None reused=1468 total=31.452s
+phase1: cache-2k attempt3: ttft=39.989s cached=None reused=1468 total=40.092s
+phase1: multiturn turn1 ttft=26.202 turn2 ttft=4.599 cached=None
+phase1: wrote /home/bk/Projects/hermes-strata-setup/benchmarks/2026-12-25/data/01-inference.json
+=== EXIT phase1_inference.py code=0 2026-12-25T12:38:12-05:00 ===
+=== START phase2_sustained.py 2026-12-25T12:38:12-05:00 ===
+phase2: req 0 (short) total=31.767s err=None
+phase2: req 5 (long) total=1.196s err=None
+phase2: req 10 (medium) total=0.238s err=None
+phase2: req 15 (short) total=1.045s err=None
+phase2: req 20 (long) total=1.131s err=None
+phase2: req 25 (medium) total=0.234s err=None
+phase2: req 30 (short) total=1.053s err=None
+phase2: req 35 (long) total=1.248s err=None
+phase2: req 40 (medium) total=0.232s err=None
+phase2: req 45 (short) total=1.049s err=None
+phase2: req 50 (long) total=1.123s err=None
+phase2: req 55 (medium) total=0.228s err=None
+phase2: req 60 (short) total=1.048s err=None
+phase2: req 65 (long) total=1.12s err=None
+phase2: req 70 (medium) total=0.228s err=None
+phase2: req 75 (short) total=1.062s err=None
+phase2: req 80 (long) total=1.103s err=None
+phase2: req 85 (medium) total=0.226s err=None
+phase2: req 90 (short) total=1.042s err=None
+phase2: req 95 (long) total=1.112s err=None
+phase2: req 100 (medium) total=0.226s err=None
+phase2: req 105 (short) total=1.041s err=None
+phase2: req 110 (long) total=1.109s err=None
+phase2: req 115 (medium) total=0.225s err=None
+phase2: req 120 (short) total=1.043s err=None
+phase2: req 125 (long) total=1.108s err=None
+phase2: req 130 (medium) total=0.225s err=None
+phase2: req 135 (short) total=1.043s err=None
+phase2: req 140 (long) total=1.106s err=None
+phase2: req 145 (medium) total=0.224s err=None
+phase2: req 150 (short) total=1.04s err=None
+phase2: req 155 (long) total=1.105s err=None
+phase2: req 160 (medium) total=0.228s err=None
+phase2: req 165 (short) total=1.043s err=None
+phase2: req 170 (long) total=1.106s err=None
+phase2: req 175 (medium) total=0.226s err=None
+phase2: req 180 (short) total=1.044s err=None
+phase2: req 185 (long) total=1.115s err=None
+phase2: req 190 (medium) total=0.228s err=None
+phase2: req 195 (short) total=1.048s err=None
+phase2: req 200 (long) total=1.109s err=None
+phase2: req 205 (medium) total=0.228s err=None
+phase2: req 210 (short) total=1.051s err=None
+phase2: req 215 (long) total=1.109s err=None
+phase2: req 220 (medium) total=0.23s err=None
+phase2: req 225 (short) total=1.047s err=None
+phase2: req 230 (long) total=1.113s err=None
+phase2: req 235 (medium) total=0.231s err=None
+phase2: req 240 (short) total=1.046s err=None
+phase2: req 245 (long) total=1.11s err=None
+phase2: req 250 (medium) total=0.227s err=None
+phase2: req 255 (short) total=1.046s err=None
+phase2: req 260 (long) total=1.11s err=None
+phase2: req 265 (medium) total=0.228s err=None
+phase2: req 270 (short) total=1.042s err=None
+phase2: req 275 (long) total=1.109s err=None
+phase2: req 280 (medium) total=0.237s err=None
+phase2: req 285 (short) total=1.044s err=None
+phase2: req 290 (long) total=1.111s err=None
+phase2: req 295 (medium) total=0.228s err=None
+phase2: req 300 (short) total=1.046s err=None
+phase2: req 305 (long) total=1.107s err=None
+phase2: req 310 (medium) total=0.228s err=None
+phase2: req 315 (short) total=1.049s err=None
+phase2: req 320 (long) total=1.11s err=None
+phase2: req 325 (medium) total=0.228s err=None
+phase2: req 330 (short) total=1.073s err=None
+phase2: req 335 (long) total=1.111s err=None
+phase2: req 340 (medium) total=0.229s err=None
+phase2: req 345 (short) total=1.049s err=None
+phase2: req 350 (long) total=1.109s err=None
+phase2: req 355 (medium) total=0.227s err=None
+phase2: req 360 (short) total=1.044s err=None
+phase2: req 365 (long) total=1.11s err=None
+phase2: req 370 (medium) total=0.234s err=None
+phase2: req 375 (short) total=1.047s err=None
+phase2: req 380 (long) total=1.11s err=None
+phase2: req 385 (medium) total=0.229s err=None
+phase2: req 390 (short) total=1.047s err=None
+phase2: req 395 (long) total=1.112s err=None
+phase2: req 400 (medium) total=0.229s err=None
+phase2: req 405 (short) total=1.044s err=None
+phase2: req 410 (long) total=1.11s err=None
+phase2: req 415 (medium) total=0.229s err=None
+phase2: req 420 (short) total=1.044s err=None
+phase2: req 425 (long) total=1.109s err=None
+phase2: req 430 (medium) total=0.232s err=None
+phase2: req 435 (short) total=1.042s err=None
+phase2: req 440 (long) total=1.109s err=None
+phase2: req 445 (medium) total=0.229s err=None
+phase2: req 450 (short) total=1.044s err=None
+phase2: req 455 (long) total=1.108s err=None
+phase2: req 460 (medium) total=0.229s err=None
+phase2: req 465 (short) total=1.042s err=None
+phase2: req 470 (long) total=1.108s err=None
+phase2: req 475 (medium) total=0.229s err=None
+phase2: req 480 (short) total=1.045s err=None
+phase2: req 485 (long) total=1.109s err=None
+phase2: req 490 (medium) total=0.229s err=None
+phase2: req 495 (short) total=1.045s err=None
+phase2: req 500 (long) total=1.11s err=None
+phase2: req 505 (medium) total=0.228s err=None
+phase2: req 510 (short) total=1.042s err=None
+phase2: req 515 (long) total=1.11s err=None
+phase2: req 520 (medium) total=0.228s err=None
+phase2: req 525 (short) total=1.044s err=None
+phase2: req 530 (long) total=1.109s err=None
+phase2: req 535 (medium) total=0.229s err=None
+phase2: req 540 (short) total=1.046s err=None
+phase2: req 545 (long) total=1.11s err=None
+phase2: req 550 (medium) total=0.229s err=None
+phase2: req 555 (short) total=1.045s err=None
+phase2: req 560 (long) total=1.107s err=None
+phase2: req 565 (medium) total=0.227s err=None
+phase2: req 570 (short) total=1.043s err=None
+phase2: req 575 (long) total=1.108s err=None
+phase2: req 580 (medium) total=0.231s err=None
+phase2: req 585 (short) total=1.045s err=None
+phase2: req 590 (long) total=1.108s err=None
+phase2: req 595 (medium) total=0.227s err=None
+phase2: req 600 (short) total=1.045s err=None
+phase2: req 605 (long) total=1.112s err=None
+phase2: req 610 (medium) total=0.228s err=None
+phase2: req 615 (short) total=1.045s err=None
+phase2: req 620 (long) total=1.11s err=None
+phase2: req 625 (medium) total=0.228s err=None
+phase2: req 630 (short) total=1.047s err=None
+phase2: req 635 (long) total=1.111s err=None
+phase2: req 640 (medium) total=0.228s err=None
+phase2: req 645 (short) total=1.043s err=None
+phase2: req 650 (long) total=1.112s err=None
+phase2: req 655 (medium) total=0.229s err=None
+phase2: req 660 (short) total=1.05s err=None
+phase2: req 665 (long) total=1.106s err=None
+phase2: req 670 (medium) total=0.228s err=None
+phase2: req 675 (short) total=1.044s err=None
+phase2: req 680 (long) total=1.108s err=None
+phase2: req 685 (medium) total=0.229s err=None
+phase2: req 690 (short) total=1.042s err=None
+phase2: req 695 (long) total=1.109s err=None
+phase2: req 700 (medium) total=0.229s err=None
+phase2: req 705 (short) total=1.044s err=None
+phase2: req 710 (long) total=1.109s err=None
+phase2: req 715 (medium) total=0.241s err=None
+phase2: req 720 (short) total=1.047s err=None
+phase2: req 725 (long) total=1.108s err=None
+phase2: req 730 (medium) total=0.229s err=None
+phase2: req 735 (short) total=1.042s err=None
+phase2: req 740 (long) total=1.116s err=None
+phase2: req 745 (medium) total=0.228s err=None
+phase2: req 750 (short) total=1.043s err=None
+phase2: req 755 (long) total=1.109s err=None
+phase2: req 760 (medium) total=0.228s err=None
+phase2: req 765 (short) total=1.05s err=None
+phase2: req 770 (long) total=1.111s err=None
+phase2: req 775 (medium) total=0.231s err=None
+phase2: req 780 (short) total=1.042s err=None
+phase2: req 785 (long) total=1.108s err=None
+phase2: req 790 (medium) total=0.229s err=None
+phase2: req 795 (short) total=1.049s err=None
+phase2: req 800 (long) total=1.109s err=None
+phase2: req 805 (medium) total=0.227s err=None
+phase2: req 810 (short) total=1.043s err=None
+phase2: req 815 (long) total=1.111s err=None
+phase2: req 820 (medium) total=0.228s err=None
+phase2: req 825 (short) total=1.044s err=None
+phase2: req 830 (long) total=1.108s err=None
+phase2: req 835 (medium) total=0.23s err=None
+phase2: req 840 (short) total=1.044s err=None
+phase2: req 845 (long) total=1.109s err=None
+phase2: req 850 (medium) total=0.229s err=None
+phase2: req 855 (short) total=1.044s err=None
+phase2: req 860 (long) total=1.109s err=None
+phase2: req 865 (medium) total=0.229s err=None
+phase2: req 870 (short) total=1.046s err=None
+phase2: req 875 (long) total=1.108s err=None
+phase2: req 880 (medium) total=0.228s err=None
+phase2: req 885 (short) total=1.043s err=None
+phase2: req 890 (long) total=1.109s err=None
+phase2: req 895 (medium) total=0.229s err=None
+phase2: req 900 (short) total=1.043s err=None
+phase2: req 905 (long) total=1.111s err=None
+phase2: req 910 (medium) total=0.227s err=None
+phase2: req 915 (short) total=1.045s err=None
+phase2: req 920 (long) total=1.111s err=None
+phase2: req 925 (medium) total=0.232s err=None
+phase2: req 930 (short) total=1.043s err=None
+phase2: req 935 (long) total=1.109s err=None
+phase2: req 940 (medium) total=0.23s err=None
+phase2: req 945 (short) total=1.044s err=None
+phase2: req 950 (long) total=1.11s err=None
+phase2: req 955 (medium) total=0.229s err=None
+phase2: req 960 (short) total=1.043s err=None
+phase2: req 965 (long) total=1.11s err=None
+phase2: req 970 (medium) total=0.232s err=None
+phase2: req 975 (short) total=1.044s err=None
+phase2: req 980 (long) total=1.111s err=None
+phase2: wrote /home/bk/Projects/hermes-strata-setup/benchmarks/2026-12-25/data/02-sustained.json (984 reqs, 32.81/min, errors=0)
+=== EXIT phase2_sustained.py code=0 2026-12-25T13:08:13-05:00 ===
+=== START phase3_longctx.py 2026-12-25T13:08:13-05:00 ===
+phase3: level=4096 cold it=0: prompt=3732 prefill=592.0 t/s decode=34.3 wall=7.674s rss=29778MiB niah=True multidoc=True retain=True err=None
+phase3: level=4096 warm it=1: prompt=3732 prefill=17603.8 t/s decode=40.9 wall=1.361s rss=29903MiB niah=True multidoc=True retain=True err=None
+phase3: level=4096 warm it=2: prompt=3732 prefill=18384.2 t/s decode=42.6 wall=1.305s rss=29903MiB niah=True multidoc=True retain=True err=None
+phase3: level=8192 cold it=0: prompt=7328 prefill=579.6 t/s decode=43.9 wall=13.713s rss=29903MiB niah=True multidoc=True retain=True err=None
+phase3: level=8192 warm it=1: prompt=7328 prefill=34895.2 t/s decode=42.0 wall=1.329s rss=29903MiB niah=True multidoc=True retain=True err=None
+phase3: level=8192 warm it=2: prompt=7328 prefill=33158.4 t/s decode=42.5 wall=1.328s rss=29903MiB niah=True multidoc=True retain=True err=None
+phase3: level=16384 cold it=0: prompt=14297 prefill=584.2 t/s decode=41.4 wall=25.609s rss=29903MiB niah=True multidoc=True retain=True err=None
+phase3: level=16384 warm it=1: prompt=14297 prefill=61625.0 t/s decode=40.3 wall=1.399s rss=29778MiB niah=True multidoc=True retain=True err=None
+phase3: level=16384 warm it=2: prompt=14297 prefill=64400.9 t/s decode=40.3 wall=1.387s rss=29778MiB niah=True multidoc=True retain=True err=None
+phase3: level=32768 cold it=0: prompt=28482 prefill=580.9 t/s decode=39.6 wall=50.218s rss=29778MiB niah=True multidoc=True retain=True err=None
+phase3: level=32768 warm it=1: prompt=28482 prefill=134349.1 t/s decode=40.6 wall=1.371s rss=29652MiB niah=True multidoc=True retain=True err=None
+phase3: level=65536 cold it=0: prompt=56807 prefill=575.2 t/s decode=34.7 wall=103.657s rss=29652MiB niah=True multidoc=True retain=True err=None
+phase3: level=131072 cold it=0: prompt=113255 prefill=564.1 t/s decode=35.1 wall=205.288s rss=29778MiB niah=True multidoc=True retain=True err=None
+phase3: level=262144 cold it=0: prompt=226192 prefill=543.7 t/s decode=36.8 wall=417.298s rss=29841MiB niah=True multidoc=True retain=True err=None
+phase3: wrote /home/bk/Projects/hermes-strata-setup/benchmarks/2026-12-25/data/03-longctx.json
+=== EXIT phase3_longctx.py code=0 2026-12-25T13:23:17-05:00 ===
+=== START phase4_reasoning.py 2026-12-25T13:23:17-05:00 ===
+phase4: q1 (math) correct=True reply='**360**' tok/s=42.9 err=None
+phase4: q2 (math) correct=False reply='**5**\n\nEach machine produces 39 ÷ 3 = 13 widgets in 3 hours,' tok/s=36.8 err=None
+phase4: q3 (math) correct=True reply='300' tok/s=None err=None
+phase4: q4 (math) correct=True reply='400' tok/s=None err=None
+phase4: q5 (math) correct=False reply='36' tok/s=None err=None
+phase4: q6 (math) correct=True reply='50' tok/s=None err=None
+phase4: q7 (math) correct=True reply='64' tok/s=None err=None
+phase4: q8 (math) correct=True reply='1024' tok/s=66.7 err=None
+phase4: q9 (math) correct=False reply='5/10' tok/s=72.5 err=None
+phase4: q10 (math) correct=True reply='6' tok/s=None err=None
+phase4: q11 (logic) correct=False reply='Yes' tok/s=None err=None
+phase4: q12 (logic) correct=False reply='No' tok/s=None err=None
+phase4: q13 (logic) correct=False reply='No' tok/s=None err=None
+phase4: q14 (logic) correct=False reply='**mixed**\n\nSince every label is wrong, the box labeled "mixe' tok/s=27.4 err=None
+phase4: q15 (logic) correct=True reply='5' tok/s=None err=None
+phase4: q16 (logic) correct=True reply='42' tok/s=None err=None
+phase4: q17 (code) correct=True reply='[2, 3]' tok/s=49.3 err=None
+phase4: q18 (code) correct=True reply='8' tok/s=None err=None
+phase4: q19 (code) correct=True reply='012' tok/s=56.3 err=None
+phase4: q20 (code) correct=True reply='5' tok/s=None err=None
+phase4: q21 (pattern) correct=True reply='13' tok/s=None err=None
+phase4: q22 (pattern) correct=True reply='243' tok/s=None err=None
+phase4: q23 (pattern) correct=True reply='I9' tok/s=None err=None
+phase4: q24 (pattern) correct=True reply='64' tok/s=None err=None
+phase4: wrote /home/bk/Projects/hermes-strata-setup/benchmarks/2026-12-25/data/04-reasoning.json overall=0.7083333333333334
+=== EXIT phase4_reasoning.py code=0 2026-12-25T13:24:05-05:00 ===
+=== START phase5_swe.py 2026-12-25T13:24:05-05:00 ===
+phase5: offbyone: passed=False intact=True wall=1200.1s exit=-1
+phase5: parse_duration: passed=True intact=True wall=47.9s exit=0
+phase5: etl_debug: passed=True intact=True wall=47.5s exit=0
+phase5: wrote /home/bk/Projects/hermes-strata-setup/benchmarks/2026-12-25/data/05-swe.json
+=== EXIT phase5_swe.py code=0 2026-12-25T13:45:40-05:00 ===
+aggregate: wrote /home/bk/Projects/hermes-strata-setup/benchmarks/2026-12-25/data/summary.json and /home/bk/Projects/hermes-strata-setup/benchmarks/2026-12-25/data/summary-tables.md
+=== ALL DONE 2026-12-25T13:45:41-05:00 ===
+=== RERUN START 2026-12-25T13:59:57-05:00 ===
+--- phase1 (clean) ---
+phase1: short run1: ttft=16.051s prefill=5.4 decode=38.1 tps total=16.156s
+phase1: short run2: ttft=9.182s prefill=9.3 decode=34.5 tps total=9.298s
+phase1: short run3: ttft=21.241s prefill=4.0 decode=None tps total=21.242s
+phase1: medium run1: ttft=1.27s prefill=233.9 decode=35.0 tps total=2.556s
+phase1: medium run2: ttft=1.205s prefill=246.5 decode=None tps total=1.206s
+phase1: medium run3: ttft=1.186s prefill=253.0 decode=43.1 tps total=2.231s
+phase1: long run1: ttft=1.337s prefill=329.8 decode=34.0 tps total=2.424s
+phase1: long run2: ttft=1.327s prefill=331.6 decode=42.3 tps total=2.084s
+phase1: long run3: ttft=1.295s prefill=340.5 decode=43.9 tps total=2.023s
+phase1: cache-2k attempt1: ttft=2.653s cached=None reused=0 total=2.653s
+phase1: cache-2k attempt2: ttft=0.283s cached=None reused=1468 total=0.284s
+phase1: cache-2k attempt3: ttft=0.287s cached=None reused=1468 total=0.288s
+phase1: multiturn turn1 ttft=0.268 turn2 ttft=0.637 cached=None
+phase1: wrote /home/bk/Projects/hermes-strata-setup/benchmarks/2026-12-25/data/01-inference.json
+--- phase4 (fixed scorer) ---
+phase4: q1 (math) correct=False reply='60' tok/s=None err=None
+phase4: q2 (math) correct=True reply='3 machines produce 39 widgets in 3 hours.\n\nRate per machine:' tok/s=38.5 err=None
+phase4: q3 (math) correct=True reply='300' tok/s=None err=None
+phase4: q4 (math) correct=True reply='400' tok/s=None err=None
+phase4: q5 (math) correct=False reply='36' tok/s=None err=None
+phase4: q6 (math) correct=True reply='50' tok/s=None err=None
+phase4: q7 (math) correct=True reply='64' tok/s=None err=None
+phase4: q8 (math) correct=True reply='1024' tok/s=67.6 err=None
+phase4: q9 (math) correct=False reply='5/10' tok/s=73.5 err=None
+phase4: q10 (math) correct=True reply='6' tok/s=None err=None
+phase4: q11 (logic) correct=True reply='Yes' tok/s=None err=None
+phase4: q12 (logic) correct=True reply='No.' tok/s=None err=None
+phase4: q13 (logic) correct=True reply='No' tok/s=None err=None
+phase4: q14 (logic) correct=True reply='**mixed**\n\nSince every label is wrong, the box labeled "mixe' tok/s=28.9 err=None
+phase4: q15 (logic) correct=True reply='5' tok/s=None err=None
+phase4: q16 (logic) correct=True reply='42' tok/s=None err=None
+phase4: q17 (code) correct=True reply='[2, 3]' tok/s=35.4 err=None
+phase4: q18 (code) correct=True reply='8' tok/s=None err=None
+phase4: q19 (code) correct=True reply='012' tok/s=None err=None
+phase4: q20 (code) correct=True reply='5' tok/s=None err=None
+phase4: q21 (pattern) correct=True reply='13' tok/s=None err=None
+phase4: q22 (pattern) correct=True reply='243' tok/s=None err=None
+phase4: q23 (pattern) correct=True reply='I9' tok/s=None err=None
+phase4: q24 (pattern) correct=True reply='64' tok/s=None err=None
+phase4: wrote /home/bk/Projects/hermes-strata-setup/benchmarks/2026-12-25/data/04-reasoning.json overall=0.875
+--- phase5 offbyone (fixed test) ---
+phase5: offbyone: passed=True intact=True wall=114.0s exit=0
+phase5: wrote /home/bk/Projects/hermes-strata-setup/benchmarks/2026-12-25/data/05-swe.json
+aggregate: wrote /home/bk/Projects/hermes-strata-setup/benchmarks/2026-12-25/data/summary.json and /home/bk/Projects/hermes-strata-setup/benchmarks/2026-12-25/data/summary-tables.md
+=== RERUN DONE 2026-12-25T14:04:18-05:00 ===
+=== RERUN2: quiet buffer 180s 2026-12-25T14:17:01-05:00 ===
+--- phase1 (clean, isolated) ---
+phase1: short run1: ttft=100.565s prefill=0.8 decode=None tps total=100.57s
+phase1: short run2: ttft=16.456s prefill=5.1 decode=34.5 tps total=16.572s
+phase1: short run3: ttft=26.461s prefill=3.3 decode=None tps total=26.462s
+phase1: medium run1: ttft=1.267s prefill=236.8 decode=None tps total=1.267s
+phase1: medium run2: ttft=1.234s prefill=240.7 decode=36.9 tps total=2.453s
+phase1: medium run3: ttft=1.205s prefill=246.5 decode=40.8 tps total=2.308s
+phase1: long run1: ttft=1.343s prefill=328.4 decode=35.2 tps total=2.394s
+phase1: long run2: ttft=1.325s prefill=332.8 decode=38.9 tps total=2.277s
+phase1: long run3: ttft=1.303s prefill=338.4 decode=40.3 tps total=2.222s
+phase1: cache-2k attempt1: ttft=2.674s cached=None reused=0 total=2.675s
+phase1: cache-2k attempt2: ttft=0.273s cached=None reused=1466 total=0.274s
+phase1: cache-2k attempt3: ttft=0.278s cached=None reused=1466 total=0.279s
+phase1: multiturn turn1 ttft=0.266 turn2 ttft=0.644 cached=None
+phase1: wrote /home/bk/Projects/hermes-strata-setup/benchmarks/2026-12-25/data/01-inference.json
+aggregate: wrote /home/bk/Projects/hermes-strata-setup/benchmarks/2026-12-25/data/summary.json and /home/bk/Projects/hermes-strata-setup/benchmarks/2026-12-25/data/summary-tables.md
+=== RERUN2 DONE 2026-12-25T14:23:15-05:00 ===
+=== ISOLATED PHASE1: waiting for server quiet 2026-12-25T14:37:16-05:00 ===
+=== engine log active (size 1578150); quiet timer reset, waited 10s 2026-12-25T14:37:26-05:00 ===
+=== engine log active (size 1578751); quiet timer reset, waited 30s 2026-12-25T14:37:46-05:00 ===
+=== quiet for 180s after 210s wait — starting phase 1 2026-12-25T14:40:46-05:00 ===
+phase1: short run1: ttft=1.19s prefill=72.3 decode=44.0 tps total=1.281s
+phase1: short run2: ttft=0.931s prefill=90.2 decode=43.0 tps total=1.024s
+phase1: short run3: ttft=0.905s prefill=92.8 decode=51.9 tps total=0.982s
+phase1: medium run1: ttft=1.246s prefill=240.8 decode=None tps total=1.246s
+phase1: medium run2: ttft=1.209s prefill=247.3 decode=36.6 tps total=2.437s
+phase1: medium run3: ttft=1.167s prefill=254.5 decode=42.3 tps total=2.232s
+phase1: long run1: ttft=1.344s prefill=327.4 decode=36.2 tps total=2.366s
+phase1: long run2: ttft=1.287s prefill=341.1 decode=43.8 tps total=2.018s
+phase1: long run3: ttft=1.265s prefill=347.8 decode=40.9 tps total=2.438s
+phase1: cache-2k attempt1: ttft=2.633s cached=None reused=0 total=2.731s
+phase1: cache-2k attempt2: ttft=0.293s cached=None reused=1468 total=0.382s
+phase1: cache-2k attempt3: ttft=0.294s cached=None reused=1468 total=0.376s
+phase1: multiturn turn1 ttft=0.253 turn2 ttft=0.615 cached=None
+phase1: wrote /home/bk/Projects/hermes-strata-setup/benchmarks/2026-12-25/data/01-inference.json
+aggregate: wrote /home/bk/Projects/hermes-strata-setup/benchmarks/2026-12-25/data/summary.json and /home/bk/Projects/hermes-strata-setup/benchmarks/2026-12-25/data/summary-tables.md
+=== ISOLATED PHASE1 DONE 2026-12-25T14:41:40-05:00 ===
