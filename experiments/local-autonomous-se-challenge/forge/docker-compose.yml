@@ -1,0 +1,66 @@
+name: forge
+
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: forge
+      POSTGRES_PASSWORD: ${FORGE_DB_PASSWORD}
+      POSTGRES_DB: forge
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U forge -d forge"]
+      interval: 5s
+      timeout: 3s
+      retries: 12
+    restart: unless-stopped
+
+  api:
+    build: ./backend
+    environment:
+      DATABASE_URL: postgresql+asyncpg://forge:${FORGE_DB_PASSWORD}@db:5432/forge
+      FORGE_JWT_SECRET: ${FORGE_JWT_SECRET:?set it in .env, min 32 chars}
+      FORGE_MASTER_KEY: ${FORGE_MASTER_KEY:?set it in .env, base64 of 32 bytes}
+      FORGE_ADMIN_USERNAME: ${FORGE_ADMIN_USERNAME:-admin}
+      FORGE_ADMIN_PASSWORD: ${FORGE_ADMIN_PASSWORD:?set it in .env}
+      FORGE_STORAGE_DIR: /var/lib/forge
+      # Host-side path of the bind mount below — required so task containers
+      # (started via the host Docker engine) mount the same workspace the
+      # API sees. See docs/DEPLOYMENT.md.
+      FORGE_HOST_STORAGE_DIR: ${FORGE_DATA_DIR}
+      FORGE_RUNNER: ${FORGE_RUNNER:-docker}
+      FORGE_DEFAULT_IMAGE: ${FORGE_DEFAULT_IMAGE:-python:3.12-slim}
+      OTEL_EXPORTER_OTLP_ENDPOINT: ${OTEL_EXPORTER_OTLP_ENDPOINT:-}
+      OTEL_SERVICE_NAME: ${OTEL_SERVICE_NAME:-forge-api}
+    volumes:
+      # Task workspaces + run artifacts. Bind mount (not a named volume) so
+      # the host Docker engine can mount the exact same paths into task
+      # containers — see FORGE_HOST_STORAGE_DIR above.
+      - ${FORGE_DATA_DIR:?set FORGE_DATA_DIR in .env to an absolute host path}:/var/lib/forge
+      # Host Docker engine access for isolated task containers.
+      # See docs/SECURITY.md for the threat model of this mount.
+      - /var/run/docker.sock:/var/run/docker.sock
+    depends_on:
+      db:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "python", "-c",
+             "import urllib.request,sys; r=urllib.request.urlopen('http://127.0.0.1:8000/healthz', timeout=3); sys.exit(0 if r.status==200 else 1)"]
+      interval: 10s
+      timeout: 5s
+      retries: 6
+      start_period: 20s
+    restart: unless-stopped
+
+  web:
+    build: ./frontend
+    ports:
+      - "${FORGE_WEB_PORT:-8080}:80"
+    depends_on:
+      api:
+        condition: service_started
+    restart: unless-stopped
+
+volumes:
+  pgdata:

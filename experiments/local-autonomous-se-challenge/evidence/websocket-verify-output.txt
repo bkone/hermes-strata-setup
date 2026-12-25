@@ -1,0 +1,5 @@
+  [PASS] snapshot frame received for run 17
+  [PASS] snapshot contains persisted log lines (10 events)
+  [PASS] bad token rejected (close code 4401)
+
+== WebSocket verification complete ==

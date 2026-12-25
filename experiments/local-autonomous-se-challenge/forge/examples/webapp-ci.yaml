@@ -1,0 +1,49 @@
+apiVersion: forge/v1
+kind: Pipeline
+metadata:
+  name: webapp-ci
+spec:
+  image: python:3.12-slim
+  concurrency: 4
+  timeoutSeconds: 300
+  retry:
+    maxAttempts: 2
+    backoffSeconds: 2
+  env:
+    CI: "true"
+  # secrets: [NPM_TOKEN]   # uncomment after storing in the project vault
+  tasks:
+    - key: checkout
+      needs: []
+      run: |
+        echo "workspace: $(pwd)"
+        echo "forge run: $FORGE_RUN_ID"
+
+    - key: lint
+      needs: [checkout]
+      run: |
+        echo "linting..."
+        sleep 1
+        echo "lint ok"
+
+    - key: unit-tests
+      needs: [checkout]
+      run: |
+        echo "running unit tests..."
+        sleep 2
+        echo "42 passed"
+
+    - key: integration-tests
+      needs: [checkout]
+      run: |
+        echo "running integration tests..."
+        sleep 3
+        echo "7 passed"
+
+    - key: build
+      needs: [lint, unit-tests, integration-tests]
+      run: |
+        echo "building artifact..."
+        mkdir -p dist
+        printf 'version=1.0.0\nbuild=%s\n' "$FORGE_RUN_ID" > dist/build-info.txt
+        echo "build complete"

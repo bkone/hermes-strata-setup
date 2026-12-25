@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 720" font-family="system-ui, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#5b6b80"/>
+    </marker>
+  </defs>
+  <rect width="1080" height="720" fill="#0b0e14"/>
+  <text x="540" y="36" text-anchor="middle" fill="#d7e0ea" font-size="20" font-weight="700">Forge — CI/CD Orchestration Platform</text>
+  <text x="540" y="58" text-anchor="middle" fill="#8494ab" font-size="13">single-host deployment · docker compose · 2026-12</text>
+
+  <!-- Users / browser -->
+  <rect x="40" y="90" width="200" height="70" rx="8" fill="#141923" stroke="#2a3444"/>
+  <text x="140" y="120" text-anchor="middle" fill="#d7e0ea" font-size="14" font-weight="600">Operators</text>
+  <text x="140" y="140" text-anchor="middle" fill="#8494ab" font-size="12">browser (React SPA)</text>
+
+  <!-- Web / nginx -->
+  <rect x="330" y="80" width="240" height="90" rx="8" fill="#141923" stroke="#2a3444"/>
+  <text x="450" y="106" text-anchor="middle" fill="#d7e0ea" font-size="14" font-weight="600">web (nginx)</text>
+  <text x="450" y="126" text-anchor="middle" fill="#8494ab" font-size="12">static SPA + proxy</text>
+  <text x="450" y="146" text-anchor="middle" fill="#8494ab" font-size="12">/api · /ws · health</text>
+
+  <line x1="240" y1="125" x2="330" y2="125" stroke="#5b6b80" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="285" y="115" text-anchor="middle" fill="#8494ab" font-size="11">HTTPS :8080</text>
+
+  <!-- API box -->
+  <rect x="330" y="210" width="420" height="330" rx="10" fill="#10151d" stroke="#2a3444"/>
+  <text x="540" y="234" text-anchor="middle" fill="#d7e0ea" font-size="15" font-weight="700">api — FastAPI service (Python 3.12)</text>
+
+  <!-- sub-boxes -->
+  <rect x="350" y="250" width="180" height="56" rx="6" fill="#1b2230" stroke="#2a3444"/>
+  <text x="440" y="272" text-anchor="middle" fill="#d7e0ea" font-size="12" font-weight="600">auth + RBAC</text>
+  <text x="440" y="290" text-anchor="middle" fill="#8494ab" font-size="11">JWT · PBKDF2 · audit</text>
+
+  <rect x="550" y="250" width="180" height="56" rx="6" fill="#1b2230" stroke="#2a3444"/>
+  <text x="640" y="272" text-anchor="middle" fill="#d7e0ea" font-size="12" font-weight="600">secrets vault</text>
+  <text x="640" y="290" text-anchor="middle" fill="#8494ab" font-size="11">AES-256-GCM · AAD-bound</text>
+
+  <rect x="350" y="320" width="380" height="80" rx="6" fill="#1b2230" stroke="#4f8cff" stroke-opacity="0.5"/>
+  <text x="540" y="342" text-anchor="middle" fill="#d7e0ea" font-size="13" font-weight="700">DAG executor</text>
+  <text x="540" y="362" text-anchor="middle" fill="#8494ab" font-size="11">YAML → validate → topo → parallel schedule</text>
+  <text x="540" y="380" text-anchor="middle" fill="#8494ab" font-size="11">retries + backoff · timeouts · cancel · crash recovery</text>
+
+  <rect x="350" y="414" width="180" height="56" rx="6" fill="#1b2230" stroke="#2a3444"/>
+  <text x="440" y="436" text-anchor="middle" fill="#d7e0ea" font-size="12" font-weight="600">log hub</text>
+  <text x="440" y="454" text-anchor="middle" fill="#8494ab" font-size="11">WS fan-out · masking</text>
+
+  <rect x="550" y="414" width="180" height="56" rx="6" fill="#1b2230" stroke="#2a3444"/>
+  <text x="640" y="436" text-anchor="middle" fill="#d7e0ea" font-size="12" font-weight="600">SBOM + scanner</text>
+  <text x="640" y="454" text-anchor="middle" fill="#8494ab" font-size="11">CycloneDX 1.5 · rules</text>
+
+  <rect x="350" y="488" width="380" height="36" rx="6" fill="#1b2230" stroke="#2a3444"/>
+  <text x="540" y="510" text-anchor="middle" fill="#8494ab" font-size="12">OpenTelemetry tracing (OTLP/HTTP when configured) · metrics</text>
+
+  <line x1="450" y1="170" x2="450" y2="210" stroke="#5b6b80" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="480" y="192" fill="#8494ab" font-size="11">REST /api/v1 · WS /ws</text>
+
+  <!-- PostgreSQL -->
+  <rect x="790" y="250" width="240" height="110" rx="8" fill="#141923" stroke="#2a3444"/>
+  <text x="910" y="276" text-anchor="middle" fill="#d7e0ea" font-size="14" font-weight="600">PostgreSQL 16</text>
+  <text x="910" y="296" text-anchor="middle" fill="#8494ab" font-size="11">users · projects · pipelines</text>
+  <text x="910" y="314" text-anchor="middle" fill="#8494ab" font-size="11">runs · task_runs · log_events</text>
+  <text x="910" y="332" text-anchor="middle" fill="#8494ab" font-size="11">secrets (ciphertext) · audit</text>
+
+  <line x1="750" y1="290" x2="790" y2="290" stroke="#5b6b80" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="770" y="280" text-anchor="middle" fill="#8494ab" font-size="11">SQL</text>
+
+  <!-- Docker engine -->
+  <rect x="790" y="400" width="240" height="130" rx="8" fill="#141923" stroke="#2a3444"/>
+  <text x="910" y="426" text-anchor="middle" fill="#d7e0ea" font-size="14" font-weight="600">Docker engine</text>
+  <text x="910" y="446" text-anchor="middle" fill="#8494ab" font-size="11">one throwaway container per task:</text>
+  <text x="910" y="464" text-anchor="middle" fill="#8494ab" font-size="11">caps dropped · no-new-privileges</text>
+  <text x="910" y="482" text-anchor="middle" fill="#8494ab" font-size="11">pids/CPU/memory caps</text>
+  <text x="910" y="500" text-anchor="middle" fill="#8494ab" font-size="11">workspace-only writable mount</text>
+
+  <line x1="750" y1="440" x2="790" y2="440" stroke="#5b6b80" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="770" y="430" text-anchor="middle" fill="#8494ab" font-size="11">docker run</text>
+
+  <!-- volume -->
+  <rect x="790" y="560" width="240" height="60" rx="8" fill="#141923" stroke="#2a3444"/>
+  <text x="910" y="586" text-anchor="middle" fill="#d7e0ea" font-size="13" font-weight="600">forge-data volume</text>
+  <text x="910" y="604" text-anchor="middle" fill="#8494ab" font-size="11">task workspaces (per run)</text>
+  <line x1="910" y1="530" x2="910" y2="560" stroke="#5b6b80" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+  <!-- flow legend -->
+  <rect x="40" y="560" width="680" height="120" rx="8" fill="#10151d" stroke="#2a3444"/>
+  <text x="60" y="586" fill="#d7e0ea" font-size="13" font-weight="600">Execution flow</text>
+  <text x="60" y="606" fill="#8494ab" font-size="12">1. trigger → YAML revalidated, secrets resolved (vault) → run row (queued)</text>
+  <text x="60" y="624" fill="#8494ab" font-size="12">2. scheduler: task starts when all `needs` succeeded; per-run + global concurrency caps</text>
+  <text x="60" y="642" fill="#8494ab" font-size="12">3. task → isolated container; stdout/stderr → mask → log hub → WebSocket + log_events</text>
+  <text x="60" y="660" fill="#8494ab" font-size="12">4. failure → retry with exponential backoff + jitter; restart → resume from checkpoint</text>
+</svg>

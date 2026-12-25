@@ -1,0 +1,19 @@
+[project]
+name = "forge-backend"
+version = "1.0.0"
+description = "Forge CI/CD orchestration platform — API service"
+requires-python = ">=3.12"
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
+addopts = "-q"
+filterwarnings = [
+    "ignore::DeprecationWarning",
+]
+
+[tool.bandit]
+exclude_dirs = ["tests", ".venv"]
+
+[tool.coverage.run]
+source = ["app"]

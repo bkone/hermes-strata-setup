@@ -1,0 +1,25 @@
+Security gates — recorded 2026-12-25 against the deployed code.
+
+$ cd forge/backend && bandit -r app -q
+bandit exit=0  issues=0
+(quiet mode prints nothing on success; the initial run before fixes had
+1 Low finding — B311 weak-RNG jitter in retry backoff — fixed and
+re-verified to zero)
+
+$ cd forge/backend && pip-audit
+No known vulnerabilities found
+
+$ repo-wide credential-pattern scan (source only, excluding .venv,
+node_modules, dist, .env):
+  grep -rEn "AKIA[0-9A-Z]{16}|BEGIN [A-Z ]*PRIVATE KEY|(password|passwd|
+  secret|api_key|token)[[:space:]]*[:=][[:space:]]*['\"][A-Za-z0-9_./+=-]{16,}"
+  → 2 matches, both intentional test fixtures in
+  backend/tests/test_scanner_sbom.py (a private-key header line and the
+  canonical public AWS sample key ID, used to exercise the scanner rules).
+  No real credentials in source.
+
+$ git ls-files | grep -E "^\.env$|node_modules|\.venv"
+  → no matches (secret .env is mode 600 on disk and untracked;
+    build artifacts ignored)
+
+Full methodology and residual-risk register: forge/docs/SECURITY.md

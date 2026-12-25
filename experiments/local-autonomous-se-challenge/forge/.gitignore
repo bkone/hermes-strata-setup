@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Node
+node_modules/
+dist/
+.vite/
+
+# Secrets & local state
+.env
+*.sqlite
+*.sqlite-journal
+data/
+forge-data/
+
+# OS
+.DS_Store

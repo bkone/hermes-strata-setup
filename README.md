@@ -257,6 +257,38 @@ For per-request prefill times, cached input counts and decode rates, see Strata'
 - These results come from ordinary agent usage on one machine, with different prompt sizes and output lengths. I haven't compared every engine or quantization.
 - I documented the setup with help from an AI assistant, using the host's configuration and measured inference logs.
 
+## Experiment: the Local Autonomous Software Engineering Challenge
+
+On December 24, 2026 I ran the Hermes agent on this machine through an
+autonomous build challenge: design and implement a production-ready,
+self-hosted CI/CD orchestration platform from scratch — FastAPI backend,
+React frontend, PostgreSQL, YAML pipelines executed as parallel DAGs in
+isolated Docker containers, RBAC and auth, a secrets vault, real-time
+logs, retries and crash recovery, SBOM generation and security scanning,
+OpenTelemetry, automated tests, a Compose deployment, and full
+documentation — under hard rules: design before code, diagnose test
+failures independently, security-review your own work and fix what it
+finds, no external LLM APIs, don't stop until it works, and back every
+claim with evidence.
+
+It worked. The write-up — architecture, results (64/64 tests passing,
+30/30 live end-to-end checks against the deployed stack, browser-verified
+UI, clean bandit and pip-audit runs), the six real bugs the verification
+gates caught along the way, and how to run it — is in
+[`experiments/local-autonomous-se-challenge/`](experiments/local-autonomous-se-challenge/).
+The generated code ("Forge") ships alongside that write-up under its
+`forge/` directory, and the raw verification transcripts are in its
+`evidence/` directory.
+
+Quick start (from the repo root):
+
+```bash
+cd experiments/local-autonomous-se-challenge/forge
+cp .env.example .env    # fill in the values it documents
+docker compose up --build -d
+# UI: http://localhost:8080 — log in with the admin account from .env
+```
+
 ## Links
 
 - [Strata inference engine](https://github.com/Niko1221/Strata)

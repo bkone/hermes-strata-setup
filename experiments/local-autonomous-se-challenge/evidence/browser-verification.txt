@@ -1,0 +1,42 @@
+Browser verification — headless Chrome 159 + CDP, real input events.
+Recorded 2026-12-25 against the live deployment (nginx :8080).
+
+Setup:
+  google-chrome-stable --headless=new --disable-gpu --no-sandbox \
+    --remote-debugging-port=9333 --user-data-dir=/tmp/forge-cdp-test \
+    --no-first-run --no-default-browser-check 'http://100.83.10.67:8080/'
+
+--- login flow (credentials read from .env at runtime, never in source) ---
+title: Forge — CI/CD Orchestrator
+pre-login text: "Forge\n\nSelf-hosted CI/CD orchestration — sign in\n\nSign in"
+focused element: INPUT
+submit: clicked            (real click on the Sign in button)
+hash after login: #/
+post-login text: "⚒ Forge | Dashboard | Secrets | Users | admin (admin) |
+  Log out | New project | Create | Projects | ID NAME SLUG OWNER |
+  1 e2e-demo e2e-demo user 1 open | ... | Recent runs | RUN PIPELINE
+  STATUS TRIGGER STARTED | #21 pipeline 21 cancelled manual ... |
+  #20 pipeline 20 succeeded manual ..."
+dashboard rendered (Projects heading): true
+table rows on dashboard: 28
+console errors captured: 0
+BROWSER FLOW: PASS
+
+--- run detail view (run #19, the 5-task webapp-ci execution) ---
+DAG svg present: true | dag nodes: 5
+log lines rendered: 20
+page text head: "⚒ Forge | Dashboard | Secrets | Users | admin (admin) |
+  Log out | Run #19 succeeded | Scan this run's workspace | Pipeline DAG |
+  checkout | lint | unit-tests | integration-tests | build | Task attempts |
+  TASK ATTEMPT STATUS EXIT DURATION ERROR | flaky-step #1 ..."
+console errors: 0
+RUN VIEW: PASS
+screenshot captured: /tmp/forge-runview-5node.png (DAG nodes green/success,
+arrows checkout -> lint/unit-tests/integration-tests -> build)
+
+Notes:
+- The SPA keeps tokens in memory only (no localStorage); the harness
+  confirmed hydration by evaluating rendered DOM text after ~4s, not by
+  dumping pre-JS markup.
+- A screenshot of the login page was also captured (dark theme, accent
+  focus ring on the username field, Sign in button) — visually verified.

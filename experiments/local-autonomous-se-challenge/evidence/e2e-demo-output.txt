@@ -1,0 +1,40 @@
+
+== Forge E2E verification against http://localhost:8080 ==
+  [PASS] healthz
+  [PASS] readyz (database up)
+  [PASS] admin login
+  [PASS] token identity (/me)
+  [PASS] wrong password rejected (401)
+  [PASS] create viewer user
+  [PASS] viewer cannot create project (403)
+  [PASS] viewer can read projects (200)
+  [PASS] create project
+  [PASS] store secret (encrypted at rest)
+  [PASS] secret listing exposes metadata only
+  [PASS] create webapp-ci pipeline (5-task DAG)
+  [PASS] create ops-demo pipeline (secrets + retry)
+  [PASS] invalid pipeline rejected (400)
+
+-- triggering webapp-ci run --
+  [PASS] webapp-ci run succeeded — in 4.3s
+  [PASS] task containers observed on docker engine
+  [PASS] all 5 tasks succeeded
+  [PASS] parallel tasks' execution intervals overlap — unit 2s / integration 3s
+  [PASS] logs captured (build/test output present)
+
+-- triggering ops-demo run (retry + masking) --
+  [PASS] ops-demo run succeeded after retry
+  [PASS] flaky task retried (2 attempts, first failed)
+  [PASS] secret value masked in logs
+
+-- triggering cancel demo --
+  [PASS] cancel accepted
+  [PASS] run ended cancelled
+  [PASS] project scan endpoint works (empty workspace)
+  [PASS] webapp-ci run workspace SBOM has the build artifact — 1 components
+  [PASS] ops-demo run workspace SBOM has files — 1 components
+  [PASS] SBOM is CycloneDX 1.5
+  [PASS] executor metrics endpoint
+  [PASS] audit trail populated
+
+== 30/30 checks passed ==
